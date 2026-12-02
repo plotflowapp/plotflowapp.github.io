@@ -1,0 +1,161 @@
+/* ==========================================================
+   Toritex cookie consent
+
+   Google Analytics is NOT loaded, and sets no cookies, until the
+   visitor clicks Accept in the banner. The choice is remembered in
+   localStorage (key: toritex_cookie_consent).
+
+   Any link with the attribute data-cookie-settings reopens the banner,
+   so the visitor can change the decision at any time.
+
+   Include this file only on pages that should run analytics.
+   Google Analytics ID is configured in one place: GA_ID below.
+==========================================================*/
+
+(function () {
+    "use strict";
+
+    var GA_ID = "G-79DZS4WT3D";
+    var KEY = "toritex_cookie_consent";
+    var POLICY_URL = "/privacy.html";
+    var banner = null;
+
+    function readChoice() {
+        try {
+            var raw = window.localStorage.getItem(KEY);
+            if (!raw) { return null; }
+            var data = JSON.parse(raw);
+            if (data && (data.analytics === "granted" || data.analytics === "denied")) {
+                return data.analytics;
+            }
+        } catch (e) { /* storage unavailable: treated as no choice yet */ }
+        return null;
+    }
+
+    function saveChoice(value) {
+        try {
+            window.localStorage.setItem(KEY, JSON.stringify({
+                analytics: value,
+                date: new Date().toISOString()
+            }));
+        } catch (e) { /* storage unavailable: the banner will show again next time */ }
+    }
+
+    function loadAnalytics() {
+        if (window.__toritexGaLoaded) { return; }
+        window.__toritexGaLoaded = true;
+
+        window["ga-disable-" + GA_ID] = false;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag("js", new Date());
+        window.gtag("config", GA_ID, {
+            allow_google_signals: false,
+            allow_ad_personalization_signals: false
+        });
+
+        var script = document.createElement("script");
+        script.async = true;
+        script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_ID);
+        document.head.appendChild(script);
+    }
+
+    function deleteAnalyticsCookies() {
+        window["ga-disable-" + GA_ID] = true;
+
+        var host = window.location.hostname;
+        var parts = host.split(".");
+        var domains = ["", host, "." + host];
+        if (parts.length > 2) {
+            domains.push("." + parts.slice(-2).join("."));
+        }
+
+        document.cookie.split(";").forEach(function (cookie) {
+            var name = cookie.split("=")[0].trim();
+            var isAnalytics = name === "_ga" || name === "_gid" ||
+                name.indexOf("_ga_") === 0 || name.indexOf("_gat") === 0;
+            if (!isAnalytics) { return; }
+
+            domains.forEach(function (domain) {
+                document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" +
+                    (domain ? "; domain=" + domain : "");
+            });
+        });
+    }
+
+    function buildBanner() {
+        var element = document.createElement("div");
+        element.className = "cc-banner";
+        element.setAttribute("role", "dialog");
+        element.setAttribute("aria-label", "Cookie settings");
+        element.innerHTML =
+            '<p>We use Google Analytics cookies to understand how this site is used. ' +
+            'They are set only if you accept. See our ' +
+            '<a href="' + POLICY_URL + '">Privacy Policy</a>.</p>' +
+            '<div class="cc-actions">' +
+            '<button type="button" class="cc-btn" data-cc="denied">Decline</button>' +
+            '<button type="button" class="cc-btn accept" data-cc="granted">Accept</button>' +
+            '</div>';
+
+        element.addEventListener("click", function (event) {
+            var target = event.target;
+            var value = target && target.getAttribute ? target.getAttribute("data-cc") : null;
+            if (value) { choose(value); }
+        });
+
+        return element;
+    }
+
+    function showBanner() {
+        if (banner && document.body.contains(banner)) { return; }
+        banner = buildBanner();
+        document.body.appendChild(banner);
+    }
+
+    function hideBanner() {
+        if (banner && banner.parentNode) {
+            banner.parentNode.removeChild(banner);
+        }
+        banner = null;
+    }
+
+    function choose(value) {
+        saveChoice(value);
+        hideBanner();
+
+        if (value === "granted") {
+            window["ga-disable-" + GA_ID] = false;
+            loadAnalytics();
+        } else {
+            deleteAnalyticsCookies();
+        }
+    }
+
+    function init() {
+        var choice = readChoice();
+
+        if (choice === "granted") {
+            loadAnalytics();
+        } else {
+            // No consent: make sure no analytics cookie from an earlier visit stays behind.
+            deleteAnalyticsCookies();
+            if (choice === null) { showBanner(); }
+        }
+
+        document.addEventListener("click", function (event) {
+            var link = event.target && event.target.closest
+                ? event.target.closest("[data-cookie-settings]")
+                : null;
+            if (link) {
+                event.preventDefault();
+                showBanner();
+            }
+        });
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+    } else {
+        init();
+    }
+})();
