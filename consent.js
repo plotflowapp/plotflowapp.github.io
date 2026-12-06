@@ -8,17 +8,27 @@
    Any link with the attribute data-cookie-settings reopens the banner,
    so the visitor can change the decision at any time.
 
-   Include this file only on pages that should run analytics.
-   Google Analytics ID is configured in one place: GA_ID below.
+   Which Google Analytics stream is used is set on the script tag:
+     <script src="/consent.js" data-ga-id="G-XXXXXXXXXX" defer></script>
+   Without data-ga-id the default below is used (Pre-Plot Check page).
 ==========================================================*/
 
 (function () {
     "use strict";
 
-    var GA_ID = "G-79DZS4WT3D";
+    var DEFAULT_GA_ID = "G-79DZS4WT3D";
     var KEY = "toritex_cookie_consent";
     var POLICY_URL = "/privacy.html";
     var banner = null;
+
+    function findGaId() {
+        var script = document.currentScript ||
+            document.querySelector('script[src$="/consent.js"], script[src="consent.js"]');
+        var id = script && script.getAttribute ? script.getAttribute("data-ga-id") : null;
+        return id && /^G-[A-Z0-9]+$/.test(id) ? id : DEFAULT_GA_ID;
+    }
+
+    var GA_ID = findGaId();
 
     function readChoice() {
         try {
