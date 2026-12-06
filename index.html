@@ -30,6 +30,20 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="site.css">
 	<meta name="robots" content="noindex, nofollow">
+    <style>
+        .stamps-showcase { padding: 72px 0; background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .stamps-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 56px; align-items: center; }
+        .stamps-copy h2 { margin: 16px 0 14px; }
+        .stamps-copy p { max-width: 560px; color: var(--text-light); line-height: 1.8; }
+        .stamps-copy ul { margin: 18px 0 0; padding-left: 22px; color: var(--text-light); line-height: 1.9; }
+        .stamps-figure { margin: 0; justify-self: center; width: 100%; max-width: 360px; overflow: hidden; border: 1px solid var(--border); border-radius: 18px; background: #fff; box-shadow: var(--shadow-medium); }
+        .stamps-figure img { display: block; width: 100%; height: auto; }
+        @media (max-width: 800px) {
+            .stamps-showcase { padding: 52px 0; }
+            .stamps-grid { grid-template-columns: 1fr; gap: 32px; }
+            .stamps-figure { max-width: 320px; }
+        }
+    </style>
 
 </head>
 
@@ -328,6 +342,54 @@ alt="Toritex Interface">
             </article>
 
         </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ===================================================== -->
+<!-- STAMPS -->
+<!-- ===================================================== -->
+
+<section id="stamps" class="stamps-showcase">
+
+    <div class="container stamps-grid">
+
+        <div class="stamps-copy">
+
+            <span class="section-tag">
+                STAMPS AND WATERMARKS
+            </span>
+
+            <h2>
+                Mark every sheet
+                as it goes out
+            </h2>
+
+            <p>
+                Turn on a watermark or an approval stamp right in the Toritex panel.
+                They are drawn on each exported layout and removed afterwards,
+                so your drawing keeps its original content.
+            </p>
+
+            <ul>
+                <li>Watermarks: PRELIMINARY, FOR REVIEW ONLY, CONFIDENTIAL or your own text</li>
+                <li>Stamps in any corner: APPROVED FOR CONSTRUCTION, REVISED, SUPERSEDED and more</li>
+                <li>Insert revision, date, time, user, drawing and layout names</li>
+            </ul>
+
+        </div>
+
+        <figure class="stamps-figure">
+            <img
+                src="assets/stamps-panel.png"
+                alt="Toritex panel in AutoCAD with Export Options and Stamps and Watermarks expanded"
+                width="602"
+                height="680"
+                loading="lazy">
+        </figure>
 
     </div>
 
