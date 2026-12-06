@@ -9,7 +9,7 @@
     <title>Toritex - Batch PDF Publishing for AutoCAD</title>
 
     <meta name="description"
-        content="Batch PDF publishing for AutoCAD. Export layouts in one operation with smart file naming, reusable presets and built-in validation.">
+        content="Batch PDF publishing for AutoCAD. Export layouts in one operation with smart file naming, reusable presets, watermarks and approval stamps.">
 
     <meta name="theme-color" content="#35516D">
 
@@ -291,6 +291,42 @@ alt="Toritex Interface">
 
             </article>
 
+            <article class="feature-card">
+
+                <div class="feature-icon">🖋️</div>
+
+                <h3>Stamps and Watermarks</h3>
+
+                <p>
+                    Add a diagonal watermark or a status stamp such as APPROVED FOR CONSTRUCTION to every exported sheet, with date, user and revision placeholders.
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <div class="feature-icon">🛡️</div>
+
+                <h3>Checks Before Export</h3>
+
+                <p>
+                    Toritex offers to save unsaved changes and warns about layouts without a plotter, so you do not wait for a batch that cannot finish.
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <div class="feature-icon">📋</div>
+
+                <h3>Result Summary and Log</h3>
+
+                <p>
+                    See how many PDFs were created, any errors and the elapsed time, and optionally save a text log of the export.
+                </p>
+
+            </article>
+
         </div>
 
     </div>
@@ -396,7 +432,7 @@ Configure
 
 <p>
 
-Choose Single or Separate PDFs, naming, folder and options.
+Choose Single or Separate PDFs, naming, folder, options and optional stamps.
 
 </p>
 
@@ -527,7 +563,7 @@ and reports the result.
 
                 <div class="faq-answer">
 
-    <p>Toritex has been tested and confirmed working with AutoCAD 2023, 2024, 2025, 2026 and 2027 (64-bit).</p>
+    <p>Toritex has been tested and confirmed working with full AutoCAD 2023, 2024, 2025, 2026 and 2027 (64-bit). AutoCAD LT does not support this type of plugin.</p>
 
 </div>
 
@@ -645,7 +681,7 @@ and reports the result.
 
                 <button class="faq-question">
 
-                    <span>Does Toritex add watermarks or stamps to PDFs?</span>
+                    <span>Can Toritex add watermarks or stamps to PDFs?</span>
 
                     <span class="faq-icon">✚</span>
 
@@ -653,7 +689,43 @@ and reports the result.
 
                 <div class="faq-answer">
 
-                    No. Toritex does not add watermarks, stamps, logos or other overlays. The PDF reflects the AutoCAD layout as configured for plotting.
+                    Yes. Turn on a watermark (a diagonal text such as PRELIMINARY, FOR REVIEW ONLY or CONFIDENTIAL, or your own text) and, separately, a status stamp in one corner of the sheet (for example APPROVED FOR CONSTRUCTION or REVISED, or your own text, with date, time, user and revision placeholders). They are added to the layouts only for the export and removed afterwards, so your drawing keeps its original content. Logos and images are not supported.
+
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+
+                    <span>Does Toritex export Model space?</span>
+
+                    <span class="faq-icon">✚</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    No. Toritex publishes the layouts (paper space tabs) of the open drawing. The Model tab is not included in the layout list.
+
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+
+                    <span>Do I need administrator rights to install it?</span>
+
+                    <span class="faq-icon">✚</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    Yes. The installer installs Toritex for all users of the computer, so Windows asks for administrator approval. To remove it later, use Apps in Windows Settings.
 
                 </div>
 
