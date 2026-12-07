@@ -265,3 +265,34 @@
         display: none;
     }
 }
+
+
+/* ---------- Headings: calmer, less like an ad ---------- */
+/* Placed last so it overrides style.css and the mobile sizes there. */
+
+h1,
+.hero h1,
+.hero.ppc-hero h1 {
+    font-size: 34px;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    font-size: 30px;
+    line-height: 1.25;
+    letter-spacing: -0.4px;
+}
+
+@media (max-width: 768px) {
+
+    h1,
+    .hero h1,
+    .hero.ppc-hero h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+}
