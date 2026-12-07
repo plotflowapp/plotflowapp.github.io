@@ -24,37 +24,38 @@
 
     <style>
         /* Page-specific additions; shared site styles are loaded from /style.css and /site.css. */
-        .cat-hero { padding: 72px 0 40px; text-align: center; }
-        .cat-hero h1 { max-width: 760px; margin: 18px auto 18px; }
-        .cat-hero p { max-width: 680px; margin: 0 auto; }
-        .cat-section { padding: 48px 0; }
-        .cat-section.cat-alt { background: #F8FAFC; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-        .cat-section h2 { margin: 14px 0 10px; }
-        .cat-lead { max-width: 680px; margin-bottom: 30px; }
-        .cat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+        .cat-hero { padding: 44px 0 20px; text-align: center; }
+        .cat-hero h1 { max-width: 760px; margin: 14px auto 12px; font-size: 34px; line-height: 1.2; }
+        .cat-hero p { max-width: 680px; margin: 0 auto; font-size: 16px; }
+        .cat-main { padding: 20px 0 64px; }
+        .cat-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: start; }
+        .cat-column { min-width: 0; }
+        .cat-column-head { margin-bottom: 18px; }
+        .cat-column-head h2 { margin: 10px 0 6px; font-size: 26px; }
+        .cat-column-head p { font-size: 15px; }
+        .cat-stack { display: grid; gap: 20px; }
         .cat-card {
             display: flex;
             flex-direction: column;
             overflow: hidden;
             background: #fff;
             border: 1px solid var(--border);
-            border-radius: 20px;
+            border-radius: 18px;
             box-shadow: var(--shadow-small);
         }
-        .cat-card-image { display: block; width: 100%; height: 220px; object-fit: cover; object-position: top center; background: #EEF3F8; border-bottom: 1px solid var(--border); }
-        .cat-card-body { display: flex; flex-direction: column; flex: 1; padding: 26px; }
-        .cat-card-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+        .cat-card-image { display: block; width: 100%; height: 170px; object-fit: cover; object-position: top center; background: #EEF3F8; border-bottom: 1px solid var(--border); }
+        .cat-card-body { display: flex; flex-direction: column; flex: 1; padding: 22px; }
+        .cat-card-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
         .cat-tag { padding: 4px 10px; border-radius: 999px; background: #EEF3F8; color: var(--primary); font-size: 12px; font-weight: 700; }
         .cat-tag.free { background: #EAF7EF; color: #258653; }
         .cat-tag.soon { background: #FFF4E5; color: #9A5B00; }
-        .cat-card h3 { margin-bottom: 10px; }
-        .cat-card p { font-size: 15px; margin-bottom: 20px; }
+        .cat-card h3 { margin-bottom: 8px; font-size: 20px; }
+        .cat-card p { font-size: 15px; margin-bottom: 18px; }
         .cat-card-actions { margin-top: auto; display: flex; gap: 12px; flex-wrap: wrap; }
-        @media (max-width: 768px) {
-            .cat-hero { padding: 48px 0 28px; }
-            .cat-section { padding: 36px 0; }
-            .cat-grid { grid-template-columns: 1fr; }
-            .cat-card-body { padding: 22px; }
+        @media (max-width: 860px) {
+            .cat-hero { padding: 32px 0 14px; }
+            .cat-hero h1 { font-size: 28px; }
+            .cat-columns { grid-template-columns: 1fr; gap: 40px; }
         }
     </style>
 
@@ -108,69 +109,75 @@
         </div>
     </section>
 
-    <section id="3ds-max" class="cat-section">
-        <div class="container">
-            <span class="section-tag">3ds Max</span>
-            <h2>Tools for 3ds Max</h2>
-            <p class="cat-lead">Scripts for 3D artists working with AI-generated and game-ready models.</p>
+    <section class="cat-main">
+        <div class="container cat-columns">
 
-            <div class="cat-grid">
-                <article class="cat-card">
-                    <img class="cat-card-image" src="https://ai2tex.toritex.com/assets/ai2tex-after.jpg" alt="ai2tex result: optimized textured model in 3ds Max" width="800" height="450" loading="lazy">
-                    <div class="cat-card-body">
-                        <div class="cat-card-tags">
-                            <span class="cat-tag free">Free</span>
-                            <span class="cat-tag">3ds Max 2023 and 2025</span>
+            <div id="3ds-max" class="cat-column">
+                <div class="cat-column-head">
+                    <span class="section-tag">3ds Max</span>
+                    <h2>Tools for 3ds Max</h2>
+                    <p>Scripts for 3D artists working with AI-generated and game-ready models.</p>
+                </div>
+
+                <div class="cat-stack">
+                    <article class="cat-card">
+                        <img class="cat-card-image" src="https://ai2tex.toritex.com/assets/ai2tex-after.jpg" alt="ai2tex result: optimized textured model in 3ds Max" width="800" height="450" loading="lazy">
+                        <div class="cat-card-body">
+                            <div class="cat-card-tags">
+                                <span class="cat-tag free">Free</span>
+                                <span class="cat-tag">3ds Max 2023 and 2025</span>
+                            </div>
+                            <h3>ai2tex</h3>
+                            <p>Retopologizes AI-generated models with the built-in 3ds Max Retopology modifier, then bakes Diffuse / Base Color and Normal maps onto a UV-mapped target.</p>
+                            <div class="cat-card-actions">
+                                <a class="button primary" href="https://ai2tex.toritex.com/">Open ai2tex</a>
+                                <a class="button outline" href="https://ai2tex.toritex.com/documentation.html">Documentation</a>
+                            </div>
                         </div>
-                        <h3>ai2tex</h3>
-                        <p>Retopologizes AI-generated models with the built-in 3ds Max Retopology modifier, then bakes Diffuse / Base Color and Normal maps onto a UV-mapped target.</p>
-                        <div class="cat-card-actions">
-                            <a class="button primary" href="https://ai2tex.toritex.com/">Open ai2tex</a>
-                            <a class="button outline" href="https://ai2tex.toritex.com/documentation.html">Documentation</a>
-                        </div>
-                    </div>
-                </article>
+                    </article>
+                </div>
             </div>
-        </div>
-    </section>
 
-    <section id="autocad" class="cat-section cat-alt">
-        <div class="container">
-            <span class="section-tag">AutoCAD</span>
-            <h2>Tools for AutoCAD</h2>
-            <p class="cat-lead">Plugins for architects, engineers and CAD teams who plot drawings to PDF.</p>
+            <div id="autocad" class="cat-column">
+                <div class="cat-column-head">
+                    <span class="section-tag">AutoCAD</span>
+                    <h2>Tools for AutoCAD</h2>
+                    <p>Plugins for architects, engineers and CAD teams who plot drawings to PDF.</p>
+                </div>
 
-            <div class="cat-grid">
-                <article class="cat-card">
-                    <img class="cat-card-image" src="/tools/preplot-check/preplot-check-preview.png" alt="Pre-Plot Check results window inside AutoCAD" width="1120" height="820" loading="lazy">
-                    <div class="cat-card-body">
-                        <div class="cat-card-tags">
-                            <span class="cat-tag free">Free</span>
-                            <span class="cat-tag">AutoCAD 2024-2027</span>
+                <div class="cat-stack">
+                    <article class="cat-card">
+                        <img class="cat-card-image" src="/tools/preplot-check/preplot-check-preview.png" alt="Pre-Plot Check results window inside AutoCAD" width="1120" height="820" loading="lazy">
+                        <div class="cat-card-body">
+                            <div class="cat-card-tags">
+                                <span class="cat-tag free">Free</span>
+                                <span class="cat-tag">AutoCAD 2024-2027</span>
+                            </div>
+                            <h3>Pre-Plot Check</h3>
+                            <p>Checks a drawing before plotting to PDF: missing xrefs, images and fonts, objects on non-plotting layers, hand-typed dimension text, title-block leftovers and duplicate sheet numbers.</p>
+                            <div class="cat-card-actions">
+                                <a class="button primary" href="/tools/preplot-check/">Open Pre-Plot Check</a>
+                            </div>
                         </div>
-                        <h3>Pre-Plot Check</h3>
-                        <p>Checks a drawing before plotting to PDF: missing xrefs, images and fonts, objects on non-plotting layers, hand-typed dimension text, title-block leftovers and duplicate sheet numbers.</p>
-                        <div class="cat-card-actions">
-                            <a class="button primary" href="/tools/preplot-check/">Open Pre-Plot Check</a>
-                        </div>
-                    </div>
-                </article>
+                    </article>
 
-                <article class="cat-card">
-                    <img class="cat-card-image" src="/assets/screenshots/main-ui.png" alt="Toritex batch PDF publishing panel inside AutoCAD" width="571" height="1394" loading="lazy">
-                    <div class="cat-card-body">
-                        <div class="cat-card-tags">
-                            <span class="cat-tag soon">Paid - launching soon</span>
-                            <span class="cat-tag">AutoCAD 2023-2027</span>
+                    <article class="cat-card">
+                        <img class="cat-card-image" src="/assets/screenshots/main-ui.png" alt="Toritex batch PDF publishing panel inside AutoCAD" width="571" height="1394" loading="lazy">
+                        <div class="cat-card-body">
+                            <div class="cat-card-tags">
+                                <span class="cat-tag soon">Paid - launching soon</span>
+                                <span class="cat-tag">AutoCAD 2023-2027</span>
+                            </div>
+                            <h3>Toritex - batch PDF publishing</h3>
+                            <p>Exports all layouts to PDF in one operation, with smart file naming, reusable presets, watermarks and approval stamps. Includes a free trial.</p>
+                            <div class="cat-card-actions">
+                                <a class="button primary" href="/">Learn more</a>
+                            </div>
                         </div>
-                        <h3>Toritex - batch PDF publishing</h3>
-                        <p>Exports all layouts to PDF in one operation, with smart file naming, reusable presets, watermarks and approval stamps. Includes a free trial.</p>
-                        <div class="cat-card-actions">
-                            <a class="button primary" href="/">Learn more</a>
-                        </div>
-                    </div>
-                </article>
+                    </article>
+                </div>
             </div>
+
         </div>
     </section>
 </main>
