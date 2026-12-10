@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Toritex-Flow - Plan Sheets and Viewports for AutoCAD</title>
+    <meta name="description" content="Toritex-Flow turns Model Space frames into plot-ready AutoCAD layouts with rotated viewports, matchlines, key plans, north arrows and a sheet index. No Civil 3D needed.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#35516D">
+
+    <link rel="canonical" href="https://toritex.com/tools/toritex-flow/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Toritex-Flow">
+    <meta property="og:title" content="Toritex-Flow - Plan Sheets and Viewports for AutoCAD">
+    <meta property="og:description" content="Toritex-Flow turns Model Space frames into plot-ready AutoCAD layouts with rotated viewports, matchlines, key plans, north arrows and a sheet index. No Civil 3D needed.">
+
+    <link rel="icon" href="/assets/logo/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/site.css">
+    <style>
+        .flow-brand span { white-space: nowrap; }
+        .flow-hero h1 { max-width: 640px; }
+        .hero-card { display: flex; justify-content: center; }
+        .hero-card img { max-width: 360px; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow-medium); }
+        .flow-problem { padding: 72px 0; background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .flow-problem-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; max-width: 1000px; margin: 0 auto; }
+        .flow-problem-card { padding: 30px; border: 1px solid var(--border); border-radius: 20px; background: #F8FAFC; }
+        .flow-problem-card.after { background: #fff; border-color: var(--primary); box-shadow: var(--shadow-small); }
+        .flow-problem-card h3 { margin: 0 0 14px; }
+        .flow-problem-card ul { margin: 0; padding-left: 22px; color: var(--text-light); line-height: 1.9; }
+        .flow-showcase { padding: 72px 0; }
+        .flow-showcase.alt { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .flow-showcase-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+        .flow-showcase.reverse .flow-showcase-copy { order: 2; }
+        .flow-showcase-copy h2 { margin: 16px 0 14px; }
+        .flow-showcase-copy p { max-width: 560px; color: var(--text-light); line-height: 1.8; }
+        .flow-showcase-copy ul { margin: 18px 0 0; padding-left: 22px; color: var(--text-light); line-height: 1.9; }
+        .flow-figure { margin: 0; overflow: hidden; border: 1px solid var(--border); border-radius: 18px; background: #fff; box-shadow: var(--shadow-medium); }
+        .flow-figure img { display: block; width: 100%; height: auto; }
+        .flow-video { padding: 72px 0 24px; }
+        .flow-video .flow-figure { max-width: 900px; margin: 0 auto; }
+        .flow-video-note { margin: 14px auto 0; text-align: center; font-size: 14px; color: var(--text-light); }
+        .flow-units { padding: 72px 0; }
+        .flow-units-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+        .flow-unit { padding: 28px; background: #fff; border: 1px solid var(--border); border-radius: 18px; }
+        .flow-unit h3 { margin: 0 0 10px; font-size: 19px; }
+        .flow-unit p { margin: 0; color: var(--text-light); line-height: 1.75; }
+        @media (max-width: 800px) {
+            .flow-problem, .flow-showcase, .flow-units { padding: 52px 0; }
+            .flow-problem-grid, .flow-showcase-grid, .flow-units-grid { grid-template-columns: 1fr; gap: 28px; }
+            .flow-showcase.reverse .flow-showcase-copy { order: 0; }
+        }
+    </style>
+</head>
+
+<body id="top">
+
+<header class="site-header">
+    <div class="container">
+
+        <a class="logo flow-brand" href="/tools/toritex-flow/">
+            <div class="logo-square">
+                <img src="/assets/toritex-logo.png" alt="Toritex-Flow">
+            </div>
+            <span>Toritex-Flow</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="/tools/toritex-flow/#features">Features</a>
+            <a href="/tools/toritex-flow/pricing.html">Pricing</a>
+            <a href="/tools/toritex-flow/#faq">FAQ</a>
+            <a href="/tools/toritex-flow/documentation.html">Documentation</a>
+            <a href="/tools/">All Tools</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="button outline" href="/tools/toritex-flow/pricing.html#buy">Buy</a>
+            <a class="button primary" href="/tools/toritex-flow/download.html"><span class="hide-sm">Start </span>Free Trial</a>
+        </div>
+
+    </div>
+</header>
+
+<main>
+
+<section class="hero flow-hero">
+<div class="container hero-grid">
+
+<div class="hero-left">
+
+<div class="badge">AutoCAD Plugin for Plan Sheets</div>
+
+<h1>From Model Space frames to plot-ready sheets <span>in one click</span></h1>
+
+<p>
+Toritex-Flow builds your layouts for you: viewports, rotation, scale,
+matchlines, key plans, north arrows and a sheet index. It runs in plain
+AutoCAD, no Civil 3D needed.
+</p>
+
+<div class="hero-buttons">
+<a href="/tools/toritex-flow/download.html" class="button primary large">Start Free Trial</a>
+<a href="#workflow" class="button outline large">See How It Works</a>
+</div>
+
+<div class="hero-benefits">
+    <div>✓ AutoCAD 2023-2027</div>
+    <div>✓ No Civil 3D needed</div>
+    <div>✓ Imperial and metric</div>
+    <div>✓ 14-day free trial</div>
+</div>
+
+</div>
+
+<div class="hero-right">
+<div class="hero-card">
+<img src="/tools/toritex-flow/assets/palette.svg" alt="Toritex-Flow palette inside AutoCAD" width="600" height="1200" fetchpriority="high">
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="compatibility">
+    <div class="container">
+        <p>Compatible with <strong>AutoCAD 2023-2027</strong> on 64-bit Windows</p>
+    </div>
+</section>
+
+<section class="flow-video">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">SEE IT IN ACTION</span>
+            <h2>A route turns into a sheet set</h2>
+        </div>
+        <figure class="flow-figure">
+            <img src="/tools/toritex-flow/assets/demo-cover.svg" alt="Toritex-Flow demo: a route polyline turned into a set of plan sheets" width="1280" height="720" loading="lazy">
+        </figure>
+        <p class="flow-video-note">Demo video coming soon</p>
+    </div>
+</section>
+
+<section class="flow-problem">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">WHY TORITEX-FLOW</span>
+            <h2>Stop building plan sheets by hand</h2>
+            <p>
+                A long road or pipeline can mean dozens of sheets, and each one takes the
+                same steps. Toritex-Flow does those steps for you, the same way every time.
+            </p>
+        </div>
+        <div class="flow-problem-grid">
+            <div class="flow-problem-card">
+                <h3>By hand, for every sheet</h3>
+                <ul>
+                    <li>Create the layout and set up the page</li>
+                    <li>Draw the viewport and set the scale</li>
+                    <li>Twist the view to follow the route</li>
+                    <li>Lock the viewport</li>
+                    <li>Add the matchline, key plan and north arrow</li>
+                    <li>Fill in the title block</li>
+                    <li>Repeat for the next sheet</li>
+                </ul>
+            </div>
+            <div class="flow-problem-card after">
+                <h3>With Toritex-Flow</h3>
+                <ul>
+                    <li>Draw or generate the frames</li>
+                    <li>Pick a scale, a sheet size and your options</li>
+                    <li>Click Generate Sheets</li>
+                    <li>Plot or publish the finished set</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="features" class="features">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">FEATURES</span>
+            <h2>Everything a plan sheet needs</h2>
+            <p>
+                The plan production tools you usually only get with Civil 3D,
+                in regular AutoCAD and at a fraction of the price.
+            </p>
+        </div>
+        <div class="features-grid">
+            <article class="feature-card">
+                <div class="feature-icon">🛣️</div>
+                <h3>Frames along a route</h3>
+                <p>Pick a centerline, pipeline or trail. Toritex-Flow places sheet frames along it with the overlap you set, sized to fill the viewport at your scale.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <h3>Find the frames you drew</h3>
+                <p>Prefer to draw frames yourself? Pick one rectangle, polyline or block and Find All picks up every matching frame in the drawing.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">🔄</div>
+                <h3>Rotated viewports</h3>
+                <p>Each viewport turns to follow the frame or the route. Smart Orient keeps sheets readable and never upside down.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">✂️</div>
+                <h3>Clipped viewports</h3>
+                <p>A frame does not have to be a rectangle. Closed polylines become viewports clipped to the same shape.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">📏</div>
+                <h3>Scale per frame</h3>
+                <p>Set one scale for the whole set or a different one for any frame. If a frame does not fit the sheet, the plugin steps up to the next standard scale and tells you.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">↔️</div>
+                <h3>Matchlines</h3>
+                <p>Drawn at the middle of the overlap between neighboring sheets and labeled with the sheet you continue on.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">🗺️</div>
+                <h3>Key plan and north arrow</h3>
+                <p>Every sheet gets a small key plan with the current sheet highlighted, plus a north arrow that turns with the view.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">📑</div>
+                <h3>Sheet index</h3>
+                <p>An outline of all sheets in Model Space and an optional SHEET INDEX layout that shows the whole set on one page.</p>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">🖨️</div>
+                <h3>Templates and page setup</h3>
+                <p>Use your own title block layout from the drawing or a .dwt/.dwg file and apply a page setup to every new sheet.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="flow-showcase alt">
+    <div class="container flow-showcase-grid">
+        <div class="flow-showcase-copy">
+            <span class="section-tag">ROUTE FRAMES</span>
+            <h2>Frames placed along your route</h2>
+            <p>
+                Pick a polyline and Toritex-Flow lays out sheet frames along it. The frame
+                size comes from the viewport size on paper and your drawing scale, so every
+                sheet fills its viewport exactly.
+            </p>
+            <ul>
+                <li>Overlap between sheets is up to you</li>
+                <li>Frames line up with the route on straight runs</li>
+                <li>The first and last frames are anchored to the route ends</li>
+                <li>Frames go on a non-plotting helper layer and load straight into the palette</li>
+            </ul>
+        </div>
+        <figure class="flow-figure">
+            <img src="/tools/toritex-flow/assets/route-frames.svg" alt="Sheet frames placed automatically along a route polyline in AutoCAD" width="1200" height="750" loading="lazy">
+        </figure>
+    </div>
+</section>
+
+<section class="flow-showcase reverse">
+    <div class="container flow-showcase-grid">
+        <div class="flow-showcase-copy">
+            <span class="section-tag">FINISHED SHEETS</span>
+            <h2>Every sheet comes out ready to plot</h2>
+            <p>
+                Each layout gets a scaled, rotated and locked viewport plus the annotation
+                you turned on. Helper layers are frozen in the viewports, so frame outlines
+                never show up on the plans.
+            </p>
+            <ul>
+                <li>Matchlines labeled MATCHLINE - SEE SHEET C-002</li>
+                <li>A key plan with the current sheet highlighted</li>
+                <li>A north arrow that follows the view twist</li>
+                <li>Title block filled with sheet number, total, scale and date</li>
+            </ul>
+        </div>
+        <figure class="flow-figure">
+            <img src="/tools/toritex-flow/assets/sheet-result.svg" alt="Generated AutoCAD sheet with matchline, key plan and north arrow" width="1200" height="800" loading="lazy">
+        </figure>
+    </div>
+</section>
+
+<section class="flow-showcase alt">
+    <div class="container flow-showcase-grid">
+        <div class="flow-showcase-copy">
+            <span class="section-tag">SHEET INDEX</span>
+            <h2>See the whole set on one page</h2>
+            <p>
+                Toritex-Flow draws the outline and name of every sheet in Model Space. It can
+                also add a SHEET INDEX layout that shows the full set at a glance, handy for
+                the cover sheet or a client review.
+            </p>
+        </div>
+        <figure class="flow-figure">
+            <img src="/tools/toritex-flow/assets/sheet-index.svg" alt="SHEET INDEX layout showing all plan sheets of a route" width="1200" height="800" loading="lazy">
+        </figure>
+    </div>
+</section>
+
+<section class="flow-units">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">IMPERIAL AND METRIC</span>
+            <h2>Works with your units and your paper</h2>
+            <p>Use the plotters, paper sizes and CAD standards you already have</p>
+        </div>
+        <div class="flow-units-grid">
+            <div class="flow-unit">
+                <h3>Scales</h3>
+                <p>Engineering scales from 1" = 10' to 1" = 100', architectural scales such as 1/4" = 1'-0", metric scales from 1:100 to 1:2000 and any custom 1:N.</p>
+            </div>
+            <div class="flow-unit">
+                <h3>Paper</h3>
+                <p>Any plotter and paper size you have: ANSI, ARCH, ISO and custom sizes. Inch and millimeter sheets are both handled.</p>
+            </div>
+            <div class="flow-unit">
+                <h3>CAD standards</h3>
+                <p>All text the plugin adds uses a text style you pick from the drawing, so the sheets match your company standards.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="workflow" class="workflow">
+<div class="container">
+
+<div class="section-header">
+<span class="section-tag">WORKFLOW</span>
+<h2>From frames to a sheet set in four steps</h2>
+<p>Set it up once, save it as a profile and reuse it on the next project</p>
+</div>
+
+<div class="timeline">
+
+<div class="step">
+<div class="step-number">1</div>
+<h3>Define frames</h3>
+<p>Draw rectangles or closed polylines, use a block, or let the plugin place frames along a route.</p>
+</div>
+
+<div class="step-line"></div>
+
+<div class="step">
+<div class="step-number">2</div>
+<h3>Set options</h3>
+<p>Choose a scale, a sheet size, a template and the annotation you want.</p>
+</div>
+
+<div class="step-line"></div>
+
+<div class="step">
+<div class="step-number">3</div>
+<h3>Generate</h3>
+<p>Click Generate Sheets. You get one layout per frame, or several viewports on one sheet.</p>
+</div>
+
+<div class="step-line"></div>
+
+<div class="step">
+<div class="step-number">4</div>
+<h3>Plot</h3>
+<p>The sheets are ready for DWG To PDF, Publish or Sheet Set Manager.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="download" class="download">
+    <div class="container">
+        <div class="download-card">
+            <span class="section-tag">START TODAY</span>
+            <h2>Ready to stop setting up sheets by hand?</h2>
+            <p>Try Toritex-Flow free for 14 days with every feature turned on. No credit card needed.</p>
+            <div class="download-buttons">
+                <a href="/tools/toritex-flow/download.html" class="button primary large">Start Free Trial</a>
+                <a href="/tools/toritex-flow/pricing.html#buy" class="button outline large">Pricing and Buy</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="faq" class="faq">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">FAQ</span>
+            <h2>Questions? We've got answers</h2>
+            <p>Everything you need to know before you try Toritex-Flow</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item active">
+                <button class="faq-question">
+                    <span>Does it need Civil 3D?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. Toritex-Flow runs in plain AutoCAD. You get route frames, matchlines and key plans without buying Civil 3D.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Which AutoCAD versions are supported?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Full AutoCAD 2023, 2024, 2025, 2026 and 2027 on 64-bit Windows. One installer covers all of them and the right build loads automatically. AutoCAD LT does not support this type of plugin.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does it work in Civil 3D, Map 3D or other AutoCAD-based products?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>They are built on AutoCAD, so Toritex-Flow is expected to work there too. We have not tested them yet. The free trial is the easiest way to check it on your setup.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does it handle metric units?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. Imperial and metric drawings are both supported: engineering scales such as 1" = 40', architectural scales such as 1/4" = 1'-0", metric scales from 1:100 to 1:2000 and any custom 1:N. Model units are read from the drawing or set by hand.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Can I use my own title block?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. Make a layout with your title block and viewport, in the current drawing or in a .dwt/.dwg file, and pick it as the template. Toritex-Flow copies it for every sheet and reuses its viewport.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Do I have to draw the frames myself?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. You can draw them, use blocks as frames, or pick a route polyline and let the plugin place them along it.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Can I run it again after I change the drawing?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. Turn on Delete previously generated tabs and the plugin removes the sheets it made last time before it builds new ones. Your other layouts are left alone.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does it require an internet connection?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. The license key is checked on your computer, so you can work offline.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is there a free trial?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. The trial lasts 14 days, includes every feature and needs no credit card.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>What happens when the 1-year license ends?</span>
+                    <span class="faq-icon">✚</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Sheet generation stops until you activate a new license. Sheets you already made stay in your drawings and keep working as normal AutoCAD layouts.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div>
+            <a class="logo footer-brand" href="/tools/toritex-flow/">
+                <div class="logo-square"><img src="/assets/toritex-logo.png" alt=""></div>
+                <span>Toritex-Flow</span>
+            </a>
+            <p>Plan sheets and viewports for AutoCAD. Built for civil engineers, surveyors and CAD teams.</p>
+            <p>Questions: <a href="mailto:tools@toritex.com?subject=Toritex-Flow%20Support">tools@toritex.com</a></p>
+        </div>
+
+        <div>
+            <h4>Product</h4>
+            <ul>
+                <li><a href="/tools/toritex-flow/#features">Features</a></li>
+                <li><a href="/tools/toritex-flow/#workflow">Workflow</a></li>
+                <li><a href="/tools/toritex-flow/pricing.html#buy">Pricing and Buy</a></li>
+                <li><a href="/tools/toritex-flow/download.html">Start Free Trial</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Resources</h4>
+            <ul>
+                <li><a href="/tools/toritex-flow/documentation.html">Documentation</a></li>
+                <li><a href="/tools/">All Tools</a></li>
+                <li><a href="#">Release Notes</a></li>
+                <li><a href="/privacy.html">Privacy Policy</a></li>
+                <li><a href="#" data-cookie-settings>Cookie settings</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Support</h4>
+            <ul>
+                <li><a href="mailto:tools@toritex.com?subject=Toritex-Flow%20Support">Contact</a></li>
+                <li><a href="/">Toritex batch PDF publishing</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <p>© 2026 Toritex · Toritex-Flow</p>
+    </div>
+
+</footer>
+
+<script src="/script.js"></script>
+<!-- Google Analytics is off on these pages for now. Put a G-... id here when it exists. -->
+<script src="/consent.js" data-ga-id="off" defer></script>
+
+</body>
+</html>
