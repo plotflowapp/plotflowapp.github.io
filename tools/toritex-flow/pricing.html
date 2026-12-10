@@ -23,6 +23,14 @@
     <link rel="stylesheet" href="/site.css">
     <style>
         .flow-brand span { white-space: nowrap; }
+        @media (max-width: 480px) {
+            .site-header .flow-brand { font-size: 20px; gap: 8px; }
+            .flow-brand .logo-square, .flow-brand .logo-square img { width: 30px; height: 30px; }
+            .site-header .header-actions .button { padding: 9px 11px; font-size: 13px; }
+        }
+        @media (max-width: 400px) {
+            .site-header .header-actions .button.outline { display: none; }
+        }
         .pricing-hero { padding: 104px 0 36px; text-align: center; }
         .pricing-hero h1 { margin: 16px auto 16px; max-width: 760px; }
         .pricing-hero p { max-width: 650px; margin: 0 auto; color: var(--text-light); font-size: 18px; line-height: 1.8; }
@@ -123,7 +131,7 @@
             </div>
             <div class="plan">
                 <h2>Studio 5</h2>
-                <p class="plan-for">For a small team of up to 5 users</p>
+                <p class="plan-for">For a small team</p>
                 <div class="price">
                     <span class="price-amount">$199</span>
                     <span class="price-label">USD</span>
@@ -133,7 +141,7 @@
             </div>
             <div class="plan">
                 <h2>Studio 15</h2>
-                <p class="plan-for">For a larger team of up to 15 users</p>
+                <p class="plan-for">For a larger team</p>
                 <div class="price">
                     <span class="price-amount">$449</span>
                     <span class="price-label">USD</span>
@@ -157,7 +165,7 @@
             </ul>
         </div>
 
-        <p class="checkout-note">Secure checkout. Payments, invoices and sales tax or VAT are handled by Paddle.</p>
+        <p class="checkout-note">Secure checkout. Payments are processed by Paddle. 30-day money-back guarantee. By buying you agree to the <a href="/tools/toritex-flow/terms.html">Terms and Conditions</a> and the <a href="/tools/toritex-flow/refund.html">Refund Policy</a>.</p>
 
     </div>
 </section>
@@ -229,6 +237,8 @@
                 <li><a href="/tools/toritex-flow/documentation.html">Documentation</a></li>
                 <li><a href="/tools/">All Tools</a></li>
                 <li><a href="#">Release Notes</a></li>
+                <li><a href="/tools/toritex-flow/terms.html">Terms and Conditions</a></li>
+                <li><a href="/tools/toritex-flow/refund.html">Refund Policy</a></li>
                 <li><a href="/privacy.html">Privacy Policy</a></li>
                 <li><a href="#" data-cookie-settings>Cookie settings</a></li>
             </ul>
