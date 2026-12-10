@@ -11,6 +11,8 @@
    Which Google Analytics stream is used is set on the script tag:
      <script src="/consent.js" data-ga-id="G-XXXXXXXXXX" defer></script>
    Without data-ga-id the default below is used (Pre-Plot Check page).
+   With data-ga-id="off" the banner works as usual, but Google Analytics
+   is never loaded (for pages that have no analytics stream yet).
 ==========================================================*/
 
 (function () {
@@ -25,6 +27,7 @@
         var script = document.currentScript ||
             document.querySelector('script[src$="/consent.js"], script[src="consent.js"]');
         var id = script && script.getAttribute ? script.getAttribute("data-ga-id") : null;
+        if (id === "off") { return null; }
         return id && /^G-[A-Z0-9]+$/.test(id) ? id : DEFAULT_GA_ID;
     }
 
@@ -52,7 +55,7 @@
     }
 
     function loadAnalytics() {
-        if (window.__toritexGaLoaded) { return; }
+        if (!GA_ID || window.__toritexGaLoaded) { return; }
         window.__toritexGaLoaded = true;
 
         window["ga-disable-" + GA_ID] = false;
@@ -71,7 +74,7 @@
     }
 
     function deleteAnalyticsCookies() {
-        window["ga-disable-" + GA_ID] = true;
+        if (GA_ID) { window["ga-disable-" + GA_ID] = true; }
 
         var host = window.location.hostname;
         var parts = host.split(".");
@@ -134,7 +137,7 @@
         hideBanner();
 
         if (value === "granted") {
-            window["ga-disable-" + GA_ID] = false;
+            if (GA_ID) { window["ga-disable-" + GA_ID] = false; }
             loadAnalytics();
         } else {
             deleteAnalyticsCookies();

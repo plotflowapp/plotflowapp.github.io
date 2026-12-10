@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Documentation - Toritex-Flow for AutoCAD</title>
+    <meta name="description" content="How to install and use Toritex-Flow: frames, route frames, viewports, templates, page setup, matchlines, key plans, title blocks and activation.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#35516D">
+
+    <link rel="canonical" href="https://toritex.com/tools/toritex-flow/documentation.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Toritex-Flow">
+    <meta property="og:title" content="Documentation - Toritex-Flow for AutoCAD">
+    <meta property="og:description" content="How to install and use Toritex-Flow: frames, route frames, viewports, templates, page setup, matchlines, key plans, title blocks and activation.">
+
+    <link rel="icon" href="/assets/logo/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/site.css">
+    <style>
+        .flow-brand span { white-space: nowrap; }
+.docs-hero{padding:104px 0 28px;text-align:center}.docs-hero h1{margin:16px auto;max-width:760px}.docs-hero p{max-width:680px;margin:auto;color:var(--text-light);font-size:18px;line-height:1.8}
+.docs-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:54px;padding:20px 0 56px}.docs-sidebar{position:sticky;top:100px;align-self:start}.docs-sidebar h4{margin:0 0 16px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--text-light)}.docs-sidebar a{display:block;padding:8px 0;color:var(--text-light);text-decoration:none}.docs-sidebar a:hover{color:var(--primary)}
+.docs-section{padding:0 0 36px;margin:0 0 36px;border-bottom:1px solid var(--border);scroll-margin-top:100px}.docs-section:last-child{border:0}.docs-section h2{margin:0 0 16px;font-size:28px}.docs-section h3{margin:26px 0 10px;font-size:19px}.docs-section p,.docs-section li{color:var(--text-light);line-height:1.8}.docs-section ul,.docs-section ol{padding-left:24px}
+.docs-note{margin:22px 0;padding:20px 22px;border:1px solid var(--border);border-radius:14px;background:#fff}.docs-note strong{color:var(--text)}
+.docs-code{display:inline-block;padding:3px 8px;border-radius:6px;background:#f3f5f7;border:1px solid var(--border);font-family:Consolas,monospace;color:var(--text);font-size:.92em}
+.docs-table-wrap{overflow-x:auto;margin-top:22px}.docs-table{width:100%;border-collapse:collapse;min-width:540px}.docs-table th,.docs-table td{padding:13px 14px;border:1px solid var(--border);text-align:left;line-height:1.6}.docs-table th{background:#f7f9fb;color:var(--text)}.docs-table td{color:var(--text-light)}
+.docs-figure{margin:24px 0;max-width:340px}.docs-figure img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:14px}.docs-figure figcaption{margin-top:8px;font-size:14px;color:var(--text-light)}
+.docs-cta{padding:56px 0 64px;text-align:center;background:#fff;border-top:1px solid var(--border)}.docs-cta p{max-width:620px;margin:0 auto 26px;color:var(--text-light);line-height:1.8}.docs-cta .button{margin:0 5px}
+@media(max-width:800px){.docs-hero{padding-top:92px}.docs-layout{grid-template-columns:1fr;gap:28px}.docs-sidebar{position:static}.docs-sidebar a{display:inline-block;margin-right:18px}}
+    </style>
+</head>
+
+<body id="top">
+
+<header class="site-header">
+    <div class="container">
+
+        <a class="logo flow-brand" href="/tools/toritex-flow/">
+            <div class="logo-square">
+                <img src="/assets/toritex-logo.png" alt="Toritex-Flow">
+            </div>
+            <span>Toritex-Flow</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="/tools/toritex-flow/#features">Features</a>
+            <a href="/tools/toritex-flow/pricing.html">Pricing</a>
+            <a href="/tools/toritex-flow/#faq">FAQ</a>
+            <a href="/tools/toritex-flow/documentation.html">Documentation</a>
+            <a href="/tools/">All Tools</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="button outline" href="/tools/toritex-flow/pricing.html#buy">Buy</a>
+            <a class="button primary" href="/tools/toritex-flow/download.html"><span class="hide-sm">Start </span>Free Trial</a>
+        </div>
+
+    </div>
+</header>
+
+<main>
+
+<section class="docs-hero"><div class="container">
+<span class="section-tag">DOCUMENTATION</span>
+<h1>Build plan sheets <span>without the repetitive work</span></h1>
+<p>Learn how to install Toritex-Flow, define frames, set up viewports and templates, add matchlines, key plans and north arrows, and activate your license.</p>
+</div></section>
+
+<section><div class="container docs-layout">
+<aside class="docs-sidebar"><h4>On this page</h4>
+<a href="#installation">Installation</a><a href="#first-run">First run</a><a href="#frames">Frames</a><a href="#route">Frames along a route</a><a href="#order">Sheet order</a><a href="#viewports">Viewports</a><a href="#layouts">Layouts and naming</a><a href="#page-setup">Page setup</a><a href="#annotation">Annotation</a><a href="#title-block">Title block</a><a href="#tools">Productivity tools</a><a href="#commands">Commands</a><a href="#activation">Trial and activation</a><a href="#troubleshooting">Troubleshooting</a><a href="#compatibility">Compatibility</a><a href="#limitations">Limitations</a>
+</aside>
+
+<div class="docs-content">
+
+<section class="docs-section" id="installation"><h2>Installation</h2>
+<ol><li>Close AutoCAD.</li><li>Run the Toritex-Flow installer and follow the steps.</li><li>Start AutoCAD and open a drawing.</li><li>Click <strong>Toritex-Flow</strong> in the <strong>Sheet Automation</strong> panel of the <strong>Toritex</strong> ribbon tab, or type <span class="docs-code">TORITEXFLOW</span>.</li></ol>
+<div class="docs-note"><strong>Supported versions:</strong> full AutoCAD 2023, 2024, 2025, 2026 and 2027, 64-bit. One installer covers all of them and the right build loads automatically. AutoCAD LT is not supported.</div>
+<figure class="docs-figure" style="max-width:640px"><img src="/tools/toritex-flow/assets/ribbon.svg" alt="Toritex-Flow button on the Toritex ribbon tab" width="1200" height="400" loading="lazy"><figcaption>The Toritex-Flow button on the Toritex ribbon tab.</figcaption></figure>
+</section>
+
+<section class="docs-section" id="first-run"><h2>First run</h2>
+<p>The button opens a dockable palette. Work through it from top to bottom: load the frames, choose how sheets are ordered and named, set the viewport and page options, turn on the annotation you need and click <strong>Generate Sheets</strong>.</p>
+<figure class="docs-figure"><img src="/tools/toritex-flow/assets/palette.svg" alt="Toritex-Flow palette in AutoCAD" width="600" height="1200" loading="lazy"><figcaption>The Toritex-Flow palette.</figcaption></figure>
+</section>
+
+<section class="docs-section" id="frames"><h2>Frames</h2>
+<p>A frame is the area of Model Space that becomes one viewport. Frames can be rectangles, rotated rectangles, closed polylines of any shape or blocks.</p>
+<ul><li><strong>Select Frame Template</strong> - pick one example frame, a polyline or a block.</li><li><strong>Find All</strong> - find every matching frame in the drawing.</li><li><strong>Select Window</strong> - find matching frames only inside an area you pick.</li><li><strong>Filter</strong> - narrow the search by layer, color, linetype, block name or attribute value.</li></ul>
+<h3>Frame list</h3>
+<p>Found frames are listed in the palette. You can move them up or down, remove them, highlight them in the drawing, zoom to a frame, give any frame its own scale or clear the whole list.</p>
+</section>
+
+<section class="docs-section" id="route"><h2>Frames along a route</h2>
+<p>Instead of drawing frames, pick a route polyline such as a centerline, alignment, pipeline or trail. Toritex-Flow places frames along it with the overlap you set.</p>
+<ul><li>The frame size is calculated from the viewport size on paper and the drawing scale, so every sheet fills its viewport.</li><li>On straight runs, frames line up with the route.</li><li>The first and last frames are anchored to the ends of the route.</li><li>Frames are drawn on a non-plotting helper layer and loaded into the frame list right away.</li></ul>
+<figure class="docs-figure" style="max-width:640px"><img src="/tools/toritex-flow/assets/route-frames.svg" alt="Frames placed along a route polyline" width="1200" height="750" loading="lazy"><figcaption>Frames placed along a route.</figcaption></figure>
+</section>
+
+<section class="docs-section" id="order"><h2>Sheet order</h2>
+<p>Sheet numbers follow the order of the frame list. You can sort the list automatically:</p>
+<ul><li>along an alignment polyline;</li><li>as a grid, row by row or column by column;</li><li>from a start point you pick;</li><li>by an attribute value of the frame block.</li></ul>
+<p>Any order can be reversed with one click.</p>
+</section>
+
+<section class="docs-section" id="viewports"><h2>Viewports</h2>
+<h3>One or several viewports per sheet</h3>
+<p>By default each frame gets its own layout. You can also pack several viewports on one sheet in a grid, each with its own scale.</p>
+<h3>Scale</h3>
+<p>Pick a scale from the list or type a custom 1:N. Engineering, architectural and metric scales are all included. You can also use <strong>Auto-Fit</strong>, which fits each frame into the viewport of your template layout.</p>
+<div class="docs-note"><strong>Automatic scale step-up:</strong> if a frame is too big for the sheet at the chosen scale, Toritex-Flow moves to the next standard scale and tells you which sheets changed.</div>
+<h3>Rotation</h3>
+<ul><li><strong>Smart Orient</strong> - picks the most readable rotation, so no sheet is upside down.</li><li><strong>Align Twist</strong> - follows the frame or route direction exactly.</li><li><strong>Off</strong> - keeps every view north-up.</li></ul>
+<h3>Clipped viewports</h3>
+<p>A frame that is not a rectangle produces a viewport clipped to the same polygon.</p>
+<figure class="docs-figure" style="max-width:640px"><img src="/tools/toritex-flow/assets/clipped-viewport.svg" alt="Viewport clipped to a polygon frame" width="1200" height="800" loading="lazy"><figcaption>A viewport clipped to a polygon frame.</figcaption></figure>
+<h3>Lock and helper layers</h3>
+<p>Viewports can be locked when they are created. Helper layers, such as frame outlines and the sheet index, are frozen inside the sheet viewports so they never show on the plans.</p>
+</section>
+
+<section class="docs-section" id="layouts"><h2>Layouts and naming</h2>
+<h3>Where the layouts come from</h3>
+<ul><li><strong>New layouts</strong> - plain new layouts.</li><li><strong>Template layout in this drawing</strong> - a copy of a layout you already have, with your title block and viewport.</li><li><strong>External template</strong> - a layout from a .dwt or .dwg file.</li></ul>
+<p>When the template has its own viewport, Toritex-Flow reuses it and aims it at each frame. Metric templates on inch sheets are handled correctly.</p>
+<h3>Layout names</h3>
+<p>Build names from a template such as <span class="docs-code">C-{Sheet#}</span>, which gives C-001, C-002 and so on.</p>
+<div class="docs-table-wrap"><table class="docs-table"><thead><tr><th>Token</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><span class="docs-code">{Sheet#}</span></td><td>Sheet number, with optional zero padding.</td></tr>
+<tr><td><span class="docs-code">{Index}</span></td><td>Position in the frame list.</td></tr>
+<tr><td><span class="docs-code">{Attr1}</span></td><td>Attribute value of the frame block.</td></tr>
+<tr><td><span class="docs-code">{Block}</span></td><td>Block name of the frame.</td></tr>
+<tr><td><span class="docs-code">{Drawing}</span></td><td>Drawing name.</td></tr>
+</tbody></table></div>
+<h3>Re-running</h3>
+<p>Turn on <strong>Delete previously generated tabs</strong> to remove the sheets made by the last run before new ones are built. Layouts you made yourself are not touched.</p>
+</section>
+
+<section class="docs-section" id="page-setup"><h2>Page setup</h2>
+<p>Apply a page setup to every new layout: plotter, paper size, plot style table (for example monochrome.ctb) and orientation. You can also use a named page setup imported from another .dwg or .dwt file, and re-apply page settings to all generated layouts in one click.</p>
+<p>Helper geometry is kept on non-plotting layers, so plots come out clean.</p>
+</section>
+
+<section class="docs-section" id="annotation"><h2>Annotation</h2>
+<h3>Matchlines</h3>
+<p>Matchlines are drawn at the middle of the overlap between neighboring sheets, across the route. Each sheet gets a label such as MATCHLINE - SEE SHEET C-002. The text always reads upright and has a fixed plotted height.</p>
+<h3>Key plan</h3>
+<p>Every sheet can show a key plan of all sheets, with the current one highlighted by a hatch or a circle and numbered. It is placed outside the viewport when there is room. Otherwise it goes into a free corner of the viewport, away from the title block, on a wipeout background.</p>
+<h3>North arrow</h3>
+<p>Use the built-in symbol or your own block. The arrow turns with the viewport twist, so it always points to real north.</p>
+<h3>Sheet index</h3>
+<p>Toritex-Flow draws the outline and name of every sheet in Model Space. It can also add a <strong>SHEET INDEX</strong> layout that shows the whole set on one page.</p>
+<figure class="docs-figure" style="max-width:640px"><img src="/tools/toritex-flow/assets/sheet-index.svg" alt="SHEET INDEX layout" width="1200" height="800" loading="lazy"><figcaption>The SHEET INDEX layout.</figcaption></figure>
+<h3>Text style</h3>
+<p>All text the plugin adds uses a text style you pick from the drawing, so it follows your CAD standards.</p>
+</section>
+
+<section class="docs-section" id="title-block"><h2>Title block</h2>
+<p>Toritex-Flow can fill in title block attributes on every sheet. Type a token as the value of an attribute tag:</p>
+<div class="docs-table-wrap"><table class="docs-table"><thead><tr><th>Token</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><span class="docs-code">{Sheet#}</span></td><td>Sheet number.</td></tr>
+<tr><td><span class="docs-code">{Total}</span></td><td>Total number of sheets.</td></tr>
+<tr><td><span class="docs-code">{Layout}</span></td><td>Layout name.</td></tr>
+<tr><td><span class="docs-code">{Scale}</span></td><td>Viewport scale.</td></tr>
+<tr><td><span class="docs-code">{Drawing}</span></td><td>Drawing name.</td></tr>
+<tr><td><span class="docs-code">{Date}</span></td><td>Current date.</td></tr>
+<tr><td><span class="docs-code">{Attr1}</span></td><td>First attribute of the frame block.</td></tr>
+<tr><td><span class="docs-code">{Attr2}</span></td><td>Second attribute of the frame block.</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="docs-section" id="tools"><h2>Productivity tools</h2>
+<ul><li><strong>Named Views</strong> - create a named view for every frame.</li><li><strong>VPs On / VPs Off</strong> - turn all layout viewports on or off, which speeds up drafting in heavy drawings.</li><li><strong>Orientation &amp; Sheet Preview</strong> - check rotation and sheet layout before you generate.</li><li><strong>Profiles</strong> - save all settings under a name, for example "Roads 1in=40ft ARCH D". The last session is remembered.</li></ul>
+<div class="docs-note"><strong>Safe by design:</strong> errors are reported on the command line and in a log file. A problem on one sheet does not crash AutoCAD or empty the other sheets.</div>
+</section>
+
+<section class="docs-section" id="commands"><h2>Commands</h2>
+<div class="docs-table-wrap"><table class="docs-table"><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody>
+<tr><td><span class="docs-code">TORITEXFLOW</span></td><td>Opens the Toritex-Flow palette.</td></tr>
+<tr><td><span class="docs-code">TORITEXFLOWMATCHLINES</span></td><td>Draws matchlines in Model Space for the loaded frames, without making sheets.</td></tr>
+<tr><td><span class="docs-code">TORITEXFLOWNAMEDVIEWS</span></td><td>Creates a named view for every loaded frame.</td></tr>
+<tr><td><span class="docs-code">TORITEXFLOWVPON</span></td><td>Turns all layout viewports on.</td></tr>
+<tr><td><span class="docs-code">TORITEXFLOWVPOFF</span></td><td>Turns all layout viewports off.</td></tr>
+<tr><td><span class="docs-code">TORITEXFLOWVPLOCK</span></td><td>Locks all layout viewports.</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="docs-section" id="activation"><h2>Trial and activation</h2>
+<h3>14-day trial</h3><p>Toritex-Flow includes a 14-day trial with every feature turned on. No credit card is needed. The palette shows how many trial days are left.</p>
+<h3>1-year license</h3><p>After you buy, the license key (TF-...) is sent to you by email. Click <strong>Activate</strong> in the palette and paste the key. The key is checked on your computer, so you do not need an internet connection or an account. The license is valid for one year. To keep using Toritex-Flow after that, buy a new license.</p>
+<div class="docs-note"><strong>Important:</strong> keep your license email. Do not share your key with other users.</div>
+</section>
+
+<section class="docs-section" id="troubleshooting"><h2>Troubleshooting</h2>
+<h3>Toritex-Flow does not appear in AutoCAD</h3><ul><li>Restart AutoCAD after installation.</li><li>Type <span class="docs-code">TORITEXFLOW</span> on the command line.</li><li>Check that you use full AutoCAD, not AutoCAD LT.</li></ul>
+<h3>Find All finds no frames</h3><ul><li>Check the filter: layer, color, linetype and block name must match your frames.</li><li>Make sure the frames are closed polylines or blocks in Model Space.</li></ul>
+<h3>A sheet got a different scale</h3><p>The frame did not fit the sheet at the chosen scale, so the plugin stepped up to the next standard scale. Make the frame smaller, pick a larger paper size or set a scale for that frame.</p>
+<h3>Something went wrong on one sheet</h3><p>Read the message on the command line or open the log file. The other sheets are still created.</p>
+</section>
+
+<section class="docs-section" id="compatibility"><h2>Compatibility</h2>
+<div class="docs-table-wrap"><table class="docs-table"><thead><tr><th>Product</th><th>Status</th></tr></thead><tbody>
+<tr><td>AutoCAD 2023-2027, 64-bit</td><td>Supported</td></tr>
+<tr><td>AutoCAD LT</td><td>Not supported (LT does not run .NET plugins)</td></tr>
+<tr><td>Civil 3D, Map 3D and other AutoCAD-based products</td><td>Expected to work, not tested yet</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="docs-section" id="limitations"><h2>Limitations</h2>
+<ul><li>AutoCAD LT is not supported.</li><li>Toritex-Flow works in the drawing that is open in AutoCAD. It does not process several DWG files in one run.</li><li>Plotting uses the plotters and paper sizes configured in your AutoCAD.</li></ul>
+<div class="docs-note"><strong>Need help?</strong> Write to Toritex support with your AutoCAD version and a short description of the problem: <a href="mailto:tools@toritex.com?subject=Toritex-Flow%20Support">tools@toritex.com</a></div>
+</section>
+
+</div></div></section>
+
+<section class="docs-cta"><div class="container">
+<h2>Ready to try Toritex-Flow?</h2><p>Start the 14-day free trial and build your next sheet set in AutoCAD with one click.</p>
+<a class="button primary large" href="/tools/toritex-flow/download.html">Start Free Trial</a><a class="button outline large" href="/tools/toritex-flow/pricing.html#buy">Pricing and Buy</a>
+</div></section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div>
+            <a class="logo footer-brand" href="/tools/toritex-flow/">
+                <div class="logo-square"><img src="/assets/toritex-logo.png" alt=""></div>
+                <span>Toritex-Flow</span>
+            </a>
+            <p>Plan sheets and viewports for AutoCAD. Built for civil engineers, surveyors and CAD teams.</p>
+            <p>Questions: <a href="mailto:tools@toritex.com?subject=Toritex-Flow%20Support">tools@toritex.com</a></p>
+        </div>
+
+        <div>
+            <h4>Product</h4>
+            <ul>
+                <li><a href="/tools/toritex-flow/#features">Features</a></li>
+                <li><a href="/tools/toritex-flow/#workflow">Workflow</a></li>
+                <li><a href="/tools/toritex-flow/pricing.html#buy">Pricing and Buy</a></li>
+                <li><a href="/tools/toritex-flow/download.html">Start Free Trial</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Resources</h4>
+            <ul>
+                <li><a href="/tools/toritex-flow/documentation.html">Documentation</a></li>
+                <li><a href="/tools/">All Tools</a></li>
+                <li><a href="#">Release Notes</a></li>
+                <li><a href="/privacy.html">Privacy Policy</a></li>
+                <li><a href="#" data-cookie-settings>Cookie settings</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Support</h4>
+            <ul>
+                <li><a href="mailto:tools@toritex.com?subject=Toritex-Flow%20Support">Contact</a></li>
+                <li><a href="/">Toritex batch PDF publishing</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <p>© 2026 Toritex · Toritex-Flow</p>
+    </div>
+
+</footer>
+
+<script src="/script.js"></script>
+<!-- Google Analytics is off on these pages for now. Put a G-... id here when it exists. -->
+<script src="/consent.js" data-ga-id="off" defer></script>
+
+</body>
+</html>
