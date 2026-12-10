@@ -23,6 +23,14 @@
     <link rel="stylesheet" href="/site.css">
     <style>
         .flow-brand span { white-space: nowrap; }
+        @media (max-width: 480px) {
+            .site-header .flow-brand { font-size: 20px; gap: 8px; }
+            .flow-brand .logo-square, .flow-brand .logo-square img { width: 30px; height: 30px; }
+            .site-header .header-actions .button { padding: 9px 11px; font-size: 13px; }
+        }
+        @media (max-width: 400px) {
+            .site-header .header-actions .button.outline { display: none; }
+        }
 .docs-hero{padding:104px 0 28px;text-align:center}.docs-hero h1{margin:16px auto;max-width:760px}.docs-hero p{max-width:680px;margin:auto;color:var(--text-light);font-size:18px;line-height:1.8}
 .docs-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:54px;padding:20px 0 56px}.docs-sidebar{position:sticky;top:100px;align-self:start}.docs-sidebar h4{margin:0 0 16px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--text-light)}.docs-sidebar a{display:block;padding:8px 0;color:var(--text-light);text-decoration:none}.docs-sidebar a:hover{color:var(--primary)}
 .docs-section{padding:0 0 36px;margin:0 0 36px;border-bottom:1px solid var(--border);scroll-margin-top:100px}.docs-section:last-child{border:0}.docs-section h2{margin:0 0 16px;font-size:28px}.docs-section h3{margin:26px 0 10px;font-size:19px}.docs-section p,.docs-section li{color:var(--text-light);line-height:1.8}.docs-section ul,.docs-section ol{padding-left:24px}
@@ -253,6 +261,8 @@
                 <li><a href="/tools/toritex-flow/documentation.html">Documentation</a></li>
                 <li><a href="/tools/">All Tools</a></li>
                 <li><a href="#">Release Notes</a></li>
+                <li><a href="/tools/toritex-flow/terms.html">Terms and Conditions</a></li>
+                <li><a href="/tools/toritex-flow/refund.html">Refund Policy</a></li>
                 <li><a href="/privacy.html">Privacy Policy</a></li>
                 <li><a href="#" data-cookie-settings>Cookie settings</a></li>
             </ul>
