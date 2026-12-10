@@ -11,6 +11,9 @@
    Which Google Analytics stream is used is set on the script tag:
      <script src="/consent.js" data-ga-id="G-XXXXXXXXXX" defer></script>
    Without data-ga-id the default below is used (Pre-Plot Check page).
+
+   This file also holds the small mobile burger menu (see the second
+   block at the bottom), because it is already loaded on every page.
 ==========================================================*/
 
 (function () {
@@ -167,5 +170,67 @@
         document.addEventListener("DOMContentLoaded", init);
     } else {
         init();
+    }
+})();
+
+
+/* ==========================================================
+   Mobile burger menu
+
+   On narrow screens the header links are hidden by CSS. This adds a
+   burger button that opens them as a dropdown. The links stay in the
+   page HTML, so nothing here affects search engines.
+==========================================================*/
+
+(function () {
+    "use strict";
+
+    function initNav() {
+        var header = document.querySelector(".site-header");
+        var nav = header && header.querySelector(".navigation");
+        var container = header && header.querySelector(".container");
+        if (!nav || !container) { return; }
+
+        if (!nav.id) { nav.id = "site-navigation"; }
+
+        var button = document.createElement("button");
+        button.type = "button";
+        button.className = "nav-toggle";
+        button.setAttribute("aria-label", "Menu");
+        button.setAttribute("aria-controls", nav.id);
+        button.setAttribute("aria-expanded", "false");
+        button.innerHTML = "<span></span><span></span><span></span>";
+        container.appendChild(button);
+
+        function setOpen(open) {
+            header.classList.toggle("nav-open", open);
+            button.setAttribute("aria-expanded", open ? "true" : "false");
+        }
+
+        button.addEventListener("click", function () {
+            setOpen(!header.classList.contains("nav-open"));
+        });
+
+        nav.addEventListener("click", function (event) {
+            if (event.target.closest && event.target.closest("a")) { setOpen(false); }
+        });
+
+        document.addEventListener("click", function (event) {
+            if (!header.contains(event.target)) { setOpen(false); }
+        });
+
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") { setOpen(false); }
+        });
+
+        window.addEventListener("resize", function () {
+            if (window.innerWidth > 768) { setOpen(false); }
+        });
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initNav);
+    } else {
+        initNav();
     }
 })();

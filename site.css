@@ -194,6 +194,47 @@
 }
 
 
+/* ---------- Mobile burger menu (button is added by consent.js) ---------- */
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    margin-left: 8px;
+    padding: 0;
+    background: #fff;
+    border: 1px solid var(--border, #E5EAF2);
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: var(--text, #1E293B);
+    border-radius: 2px;
+    transition: transform .2s, opacity .2s;
+}
+
+.site-header.nav-open .nav-toggle span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.site-header.nav-open .nav-toggle span:nth-child(2) {
+    opacity: 0;
+}
+
+.site-header.nav-open .nav-toggle span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+
 /* ---------- Tablet and mobile ---------- */
 
 @media (max-width: 768px) {
@@ -215,6 +256,37 @@
     .header-actions .button {
         padding: 10px 14px;
         font-size: 14px;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .site-header.nav-open .navigation {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        margin: 0;
+        padding: 6px 24px 14px;
+        background: #fff;
+        border-bottom: 1px solid var(--border, #E5EAF2);
+        box-shadow: 0 20px 40px rgba(15, 23, 42, .12);
+    }
+
+    .site-header.nav-open .navigation a {
+        padding: 14px 0;
+        font-size: 17px;
+        color: var(--text, #1E293B);
+        border-bottom: 1px solid var(--border, #E5EAF2);
+    }
+
+    .site-header.nav-open .navigation a:last-child {
+        border-bottom: 0;
     }
 
     .hero {
