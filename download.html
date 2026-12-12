@@ -36,10 +36,19 @@
 .requirements{max-width:760px;margin:auto}
 .requirements ul{margin:0 0 0 20px;padding:0}
 .requirements li{color:var(--text-light);line-height:1.75}
+.smartscreen{max-width:760px;margin:auto;background:#fff;border:1px solid var(--border);border-radius:18px;padding:28px 32px}
+.smartscreen p,.smartscreen li{color:var(--text-light);line-height:1.75}
+.smartscreen p{margin:0 0 14px}
+.smartscreen ol{margin:0 0 14px 22px;padding:0}
+.smartscreen li{margin:6px 0}
+.smartscreen li strong,.smartscreen h3{color:var(--text)}
+.smartscreen h3{margin:22px 0 10px;font-size:18px}
+.smartscreen h3:first-child{margin-top:0}
+.smartscreen p:last-child{margin-bottom:0}
 .activation{max-width:760px;margin:0 auto 64px;padding:34px;text-align:center;border-radius:22px;background:#F8FAFC;border:1px solid var(--border)}
 .activation h2{margin:0}
 .activation p{max-width:620px;margin:10px auto 22px;color:var(--text-light);line-height:1.75}
-@media(max-width:760px){.download-hero{padding:92px 0 28px}.download-options,.dl-steps{grid-template-columns:1fr}.trial-card{padding:28px 22px}}
+@media(max-width:760px){.download-hero{padding:92px 0 28px}.download-options,.dl-steps{grid-template-columns:1fr}.trial-card{padding:28px 22px}.smartscreen{padding:24px 22px}}
 </style>
 </head>
 <body>
@@ -84,9 +93,9 @@
 <div class="trial-card">
 <h2>Toritex for Windows</h2>
 <p>Download the Toritex installer and start your fully functional 30-day trial.</p>
-<!-- Replace # with the final MSI download URL when ready. -->
-<a href="#" class="button primary large">Download Toritex Trial</a>
-<p class="download-note">Windows · AutoCAD 2023-2027 · 64-bit</p>
+<a href="/downloads/Toritex.Setup.msi.zip" class="button primary large" download>Download Toritex Trial</a>
+<p class="download-note">ZIP archive with the installer (Toritex.Setup.msi) · Windows · AutoCAD 2023-2027 · 64-bit</p>
+<p class="download-note">Windows may show a security warning the first time. <a class="text-link" href="#windows-warning">See how to continue the installation</a>.</p>
 </div>
 
 <div class="download-options">
@@ -114,9 +123,36 @@
 <p>No complicated setup. Just install Toritex and start publishing.</p>
 </div>
 <div class="dl-steps">
-<div class="dl-step"><div class="dl-step-number">1</div><h3>Download</h3><p>Download and install the Toritex MSI package on your Windows computer.</p></div>
+<div class="dl-step"><div class="dl-step-number">1</div><h3>Download</h3><p>Download the ZIP archive, extract it and run Toritex.Setup.msi on your Windows computer.</p></div>
 <div class="dl-step"><div class="dl-step-number">2</div><h3>Start AutoCAD</h3><p>Open your drawing and launch Toritex from the AutoCAD Ribbon or with the TORITEX command.</p></div>
 <div class="dl-step"><div class="dl-step-number">3</div><h3>Try for 30 days</h3><p>Use the full functionality of Toritex during the 30-day trial period.</p></div>
+</div>
+</div>
+</section>
+
+<section class="download-section" id="windows-warning">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">WINDOWS WARNING</span>
+<h2>If Windows blocks the installer</h2>
+<p>Toritex is a new app that Windows does not know yet, so Windows may ask for your confirmation. This is normal for new installers.</p>
+</div>
+<div class="smartscreen">
+<h3>Windows protected your PC (SmartScreen)</h3>
+<ol>
+<li>Click <strong>More info</strong> in the blue window.</li>
+<li>Click <strong>Run anyway</strong>.</li>
+<li>Approve the administrator prompt and finish the installation.</li>
+</ol>
+<h3>The file does not open or is marked as blocked</h3>
+<ol>
+<li>Right-click the downloaded ZIP archive and choose <strong>Properties</strong>.</li>
+<li>At the bottom of the General tab, tick <strong>Unblock</strong> and click OK.</li>
+<li>Extract the archive again and run <strong>Toritex.Setup.msi</strong>.</li>
+</ol>
+<h3>Smart App Control is on (Windows 11)</h3>
+<p>On some Windows 11 computers, Smart App Control blocks installers it does not recognize, without a Run anyway button. To continue, open <strong>Windows Security</strong>, go to <strong>App &amp; browser control</strong> and <strong>Smart App Control settings</strong> and set it to Off. Note that Windows does not let you turn it back on without reinstalling Windows.</p>
+<p>If you need help, write to <a href="mailto:tools@toritex.com?subject=Toritex%20Support">tools@toritex.com</a>.</p>
 </div>
 </div>
 </section>
