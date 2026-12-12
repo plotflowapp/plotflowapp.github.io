@@ -5,10 +5,10 @@
    Every "Buy" button on every page carries data-plan="individual",
    data-plan="studio5" or data-plan="studio15" and is wired up here.
 
-   TO GO LIVE, change only the CONFIG block below:
-     1. environment: "sandbox" -> "production"
+   Production is ON. The CONFIG block below holds:
+     1. environment: "production" (use "sandbox" only for testing, with a test_ token and sandbox prices)
      2. token:       the live client-side token from Paddle (starts with "live_")
-     3. prices:      the live price IDs (they differ from the sandbox ones)
+     3. prices:      the live price IDs
    The client-side token is meant to be public. Never put an API key
    or any secret in this file.
 ==========================================================*/
@@ -17,12 +17,12 @@
     "use strict";
 
     var CONFIG = {
-        environment: "sandbox",
-        token: "test_ceb9d50e015fbc59001cefbaf47",
+        environment: "production",
+        token: "live_adb70914505d42f4a14f21a08a6",
         prices: {
-            individual: "pri_01m7z3enarnj1k2qtpbtqcrt5y",
-            studio5: "pri_01m7z4en7bfbjda3c8ep6f7c43",
-            studio15: "pri_01m7z4g4f7axqjhk97qrfpkhs3"
+            individual: "pri_01m9n5prjaffs7jr4e6jgvt4v9",
+            studio5: "pri_01m9n5t0b1htj3zafe7wcxczsv",
+            studio15: "pri_01m9n5ygmmx88qzgh3hw6c0zn3"
         }
     };
 
