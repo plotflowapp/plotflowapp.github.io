@@ -3,219 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Documentation - Toritex for AutoCAD</title>
-<link rel="canonical" href="https://toritex.com/documentation.html">
-<meta name="description" content="Toritex documentation: installation, layout selection, PDF publishing, filename templates, presets, export options, watermarks and stamps, activation and troubleshooting.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Toritex</title>
 <meta name="theme-color" content="#35516D">
-<link rel="icon" href="assets/logo/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="site.css">
+<link rel="icon" href="/assets/logo/favicon.svg">
 <style>
-.docs-hero{padding:104px 0 28px;text-align:center}.docs-hero h1{margin:16px auto;max-width:760px}.docs-hero p{max-width:680px;margin:auto;color:var(--text-light);font-size:18px;line-height:1.8}
-.docs-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:54px;padding:20px 0 56px}.docs-sidebar{position:sticky;top:100px;align-self:start}.docs-sidebar h4{margin:0 0 16px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--text-light)}.docs-sidebar a{display:block;padding:8px 0;color:var(--text-light);text-decoration:none}.docs-sidebar a:hover{color:var(--primary)}
-.docs-section{padding:0 0 36px;margin:0 0 36px;border-bottom:1px solid var(--border);scroll-margin-top:100px}.docs-section:last-child{border:0}.docs-section h2{margin:0 0 16px;font-size:28px}.docs-section h3{margin:26px 0 10px;font-size:19px}.docs-section p,.docs-section li{color:var(--text-light);line-height:1.8}.docs-section ul,.docs-section ol{padding-left:24px}
-.docs-note{margin:22px 0;padding:20px 22px;border:1px solid var(--border);border-radius:14px;background:#fff}.docs-note strong{color:var(--text)}
-.docs-code{display:inline-block;padding:3px 8px;border-radius:6px;background:#f3f5f7;border:1px solid var(--border);font-family:Consolas,monospace;color:var(--text);font-size:.92em}
-.docs-table-wrap{overflow-x:auto;margin-top:22px}.docs-table{width:100%;border-collapse:collapse;min-width:540px}.docs-table th,.docs-table td{padding:13px 14px;border:1px solid var(--border);text-align:left;line-height:1.6}.docs-table th{background:#f7f9fb;color:var(--text)}.docs-table td{color:var(--text-light)}
-.docs-figure{margin:24px 0;max-width:340px}.docs-figure img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:14px}.docs-figure figcaption{margin-top:8px;font-size:14px;color:var(--text-light)}
-.docs-cta{padding:56px 0 64px;text-align:center;background:#fff;border-top:1px solid var(--border)}.docs-cta p{max-width:620px;margin:0 auto 26px;color:var(--text-light);line-height:1.8}.docs-cta .button{margin:0 5px}
-@media(max-width:800px){.docs-hero{padding-top:92px}.docs-layout{grid-template-columns:1fr;gap:28px}.docs-sidebar{position:static}.docs-sidebar a{display:inline-block;margin-right:18px}}
+html,body{height:100%;margin:0}
+body{display:flex;align-items:center;justify-content:center;padding:24px;background:#F8FAFC;color:#1E293B;font-family:Inter,Segoe UI,Arial,sans-serif;text-align:center}
+.card{max-width:520px;padding:44px 36px;background:#fff;border:1px solid #E5EAF2;border-radius:22px;box-shadow:0 10px 30px rgba(15,23,42,.06)}
+.brand{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:22px;font-size:26px;font-weight:700}
+.brand img{width:38px;height:38px;object-fit:contain}
+h1{margin:0 0 12px;font-size:26px;line-height:1.25}
+p{margin:0 0 10px;color:#64748B;font-size:16px;line-height:1.7}
+a{color:#35516D}
 </style>
 </head>
 <body>
-<header class="site-header"><div class="container">
-<a class="logo" href="index.html">
-<div class="logo-square">
-    <img src="assets/toritex-logo.png" alt="Toritex">
-</div><span>Toritex</span></a>
-<nav class="navigation"><a href="index.html#features">Features</a><a href="pricing.html">Pricing</a><a href="index.html#faq">FAQ</a><a href="documentation.html">Documentation</a><a href="/tools/">All Tools</a></nav>
-<div class="header-actions"><a class="button outline" href="pricing.html#buy">Buy</a><a class="button primary" href="download.html"><span class="hide-sm">Start </span>Free Trial</a></div>
-</div></header>
-
-<main>
-<section class="docs-hero"><div class="container">
-<span class="section-tag">DOCUMENTATION</span>
-<h1>Publish AutoCAD layouts <span>without the repetitive work</span></h1>
-<p>Learn how to install Toritex, select layouts, configure PDF output, create filename templates, use presets and add watermarks and stamps.</p>
-</div></section>
-
-<section><div class="container docs-layout">
-<aside class="docs-sidebar"><h4>On this page</h4>
-<a href="#installation">Installation</a><a href="#first-run">First run</a><a href="#layouts">Select layouts</a><a href="#pdf">PDF output</a><a href="#filenames">Filename templates</a><a href="#presets">Presets</a><a href="#options">Export options</a><a href="#stamps">Stamps &amp; watermarks</a><a href="#activation">Trial &amp; activation</a><a href="#troubleshooting">Troubleshooting</a><a href="#compatibility">Compatibility</a><a href="#limitations">Limitations</a>
-</aside>
-
-<div class="docs-content">
-
-<section class="docs-section" id="installation"><h2>Installation</h2>
-<p>Toritex is installed using the Toritex installer. After installation, the plugin integrates with AutoCAD and does not require a manual <span class="docs-code">NETLOAD</span> step for normal use.</p>
-<ol><li>Close AutoCAD before running the installer.</li><li>Run the Toritex installer and follow the installation steps.</li><li>Start AutoCAD.</li><li>Open a drawing and click <strong>Toritex</strong> in the <strong>PDF Export</strong> panel of the <strong>Toritex</strong> ribbon tab, or type <span class="docs-code">TORITEX</span>.</li></ol>
-<div class="docs-note"><strong>Supported versions:</strong> full AutoCAD 2023, 2024, 2025, 2026 and 2027, 64-bit. AutoCAD LT is not supported.</div>
-<p>The installer installs Toritex for all users of the computer, so Windows asks for administrator approval. To uninstall, open Apps in Windows Settings and remove Toritex.</p>
-</section>
-
-<section class="docs-section" id="first-run"><h2>First run</h2>
-<p>Toritex works with layouts in the drawing that is currently open in AutoCAD. Start Toritex from the AutoCAD interface or use the <span class="docs-code">TORITEX</span> command.</p>
-<p>The workflow is simple: select the layouts you want to publish, choose the PDF output mode, configure the output and publish.</p>
-</section>
-
-<section class="docs-section" id="layouts"><h2>Select layouts</h2>
-<p>Click <strong>Load Layouts from Drawing</strong> to list the layouts of the open drawing, then choose exactly which ones should be included. The Model tab is not part of the list.</p>
-<ul><li><strong>All</strong> - select all available layouts.</li><li><strong>None</strong> - clear the current selection.</li><li><strong>Invert</strong> - reverse the current selection.</li><li><strong>Search</strong> - filter the layout list.</li></ul>
-<div class="docs-note"><strong>Tip:</strong> Only selected layouts are sent to the publishing operation.</div>
-</section>
-
-<section class="docs-section" id="pdf"><h2>PDF output</h2>
-<p>Toritex supports two output modes.</p>
-<div class="docs-table-wrap"><table class="docs-table"><thead><tr><th>Mode</th><th>Result</th></tr></thead><tbody>
-<tr><td>Single PDF</td><td>Selected layouts are published as one multi-page PDF.</td></tr>
-<tr><td>Separate PDFs</td><td>Each selected layout is published as its own PDF file.</td></tr>
-</tbody></table></div>
-<p>In Single PDF mode the file name is built from the template using the first selected layout.</p>
-<h3>Output folder</h3><p>Choose the destination folder for generated PDF files. Toritex remembers the last used folder.</p>
-</section>
-
-<section class="docs-section" id="filenames"><h2>Filename templates</h2>
-<p>When publishing separate PDFs, Toritex can build filenames from templates. Use the live preview to check the result.</p>
-<div class="docs-table-wrap"><table class="docs-table"><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody>
-<tr><td><span class="docs-code">{Drawing}</span></td><td>Current drawing name.</td></tr>
-<tr><td><span class="docs-code">{Layout}</span></td><td>Layout name.</td></tr>
-<tr><td><span class="docs-code">{Date}</span></td><td>Current date.</td></tr>
-<tr><td><span class="docs-code">{Time}</span></td><td>Current time.</td></tr>
-<tr><td><span class="docs-code">{Index}</span></td><td>Sequential export index.</td></tr>
-</tbody></table></div>
-<p>Invalid filename characters are sanitized automatically.</p>
-</section>
-
-<section class="docs-section" id="presets"><h2>Presets</h2>
-<p>Save frequently used export settings as presets instead of configuring the same options every time. A preset stores the export mode, the filename template, the output folder and the export options. If you save a preset under an existing name, you can update the existing one or save a new one. Toritex also remembers your last folder and last preset.</p>
-</section>
-
-<section class="docs-section" id="options"><h2>Export options</h2>
-<ul><li><strong>Create PDF subfolder</strong> - place the files in a PDF folder inside the output folder.</li><li><strong>Open folder after export</strong> - open the destination folder when the export is complete.</li><li><strong>Save export log</strong> - write a text log with the result of each file and any errors.</li></ul>
-<p>When the export finishes, a summary shows how many PDFs were created, the number of errors and the elapsed time, with buttons to open the folder or export again.</p>
-<h3>Checks before export</h3>
-<ul><li>If the drawing has unsaved changes, Toritex offers to save it first, because publishing reads the saved file. A drawing that has never been saved must be saved by you.</li><li>Layouts without an installed plotter are listed, and you can export the rest without them.</li></ul>
-</section>
-
-<section class="docs-section" id="stamps"><h2>Stamps &amp; watermarks</h2>
-<p>Toritex can add two optional overlays to every exported sheet.</p>
-<ul><li><strong>Watermark</strong> - a diagonal, semi-transparent text across the center of the sheet. Choose PRELIMINARY, FOR REVIEW ONLY or CONFIDENTIAL, or type your own text.</li><li><strong>Approval stamp</strong> - a bordered status box in the top-left, top-right, bottom-left or bottom-right corner. Choose a preset such as APPROVED FOR CONSTRUCTION, FOR REVIEW, NOT FOR CONSTRUCTION, REVISED or SUPERSEDED, or type your own text.</li></ul>
-<figure class="docs-figure"><img src="assets/stamps-panel.png" alt="Export Options and Stamps and Watermarks in the Toritex panel" width="602" height="680" loading="lazy"><figcaption>Export Options and Stamps &amp; Watermarks in the Toritex panel.</figcaption></figure>
-<p>The stamp text can include placeholders. Use the buttons below the text field to insert them.</p>
-<div class="docs-table-wrap"><table class="docs-table"><thead><tr><th>Placeholder</th><th>Meaning</th></tr></thead><tbody>
-<tr><td><span class="docs-code">{ExportDate}</span></td><td>Export date.</td></tr>
-<tr><td><span class="docs-code">{ExportTime}</span></td><td>Export time.</td></tr>
-<tr><td><span class="docs-code">{UserName}</span></td><td>Current Windows user name.</td></tr>
-<tr><td><span class="docs-code">{Revision}</span></td><td>The revision code you type in the Revision field.</td></tr>
-<tr><td><span class="docs-code">{Drawing}</span></td><td>Drawing name.</td></tr>
-<tr><td><span class="docs-code">{Layout}</span></td><td>Layout name.</td></tr>
-</tbody></table></div>
-<div class="docs-note"><strong>Your drawing:</strong> watermarks and stamps are added to the layouts only for the export and removed right after it, so the drawing keeps its original content. Because publishing reads the saved file, Toritex saves the drawing with the temporary elements before exporting and saves it again without them afterwards. Logos and images are not supported.</div>
-</section>
-
-<section class="docs-section" id="activation"><h2>Trial &amp; activation</h2>
-<h3>30-day trial</h3><p>Toritex includes a 30-day fully functional trial so you can evaluate the complete workflow before purchasing.</p>
-<h3>1-year license</h3><p>A purchased Toritex license is valid for one year, counted from the day you first activate the key. Activating the same key again on the same computer does not restart the period. License activation is designed to work offline, so Toritex does not require an always-online connection for normal use after activation. To keep using Toritex after the license period ends, buy a new license.</p>
-<div class="docs-note"><strong>Important:</strong> Keep your license information available after purchase. Do not share a license key with other users.</div>
-</section>
-
-<section class="docs-section" id="troubleshooting"><h2>Troubleshooting</h2>
-<h3>Toritex does not appear in AutoCAD</h3><ul><li>Restart AutoCAD after installation.</li><li>Confirm that you installed the correct Toritex release.</li><li>Try the <span class="docs-code">TORITEX</span> command.</li></ul>
-<h3>A PDF was not created</h3><ul><li>Confirm that the output folder is accessible.</li><li>Check that selected layouts have valid plot settings.</li><li>Make sure the configured AutoCAD plotter is available.</li><li>Review the Toritex result/summary after publishing.</li></ul>
-<h3>One layout fails during a batch</h3><p>In Separate PDFs mode, a failure on one layout does not stop the remaining layouts. Review the result summary or the export log to identify the affected layout. In Single PDF mode all selected layouts are published as one file, so a failure affects that file.</p>
-</section>
-
-<section class="docs-section" id="compatibility"><h2>Compatibility</h2><p>The current release is tested with:</p>
-<div class="docs-table-wrap"><table class="docs-table"><thead><tr><th>AutoCAD</th><th>Status</th></tr></thead><tbody>
-<tr><td>2023 64-bit</td><td>Tested</td></tr><tr><td>2024 64-bit</td><td>Tested</td></tr><tr><td>2025 64-bit</td><td>Tested</td></tr><tr><td>2026 64-bit</td><td>Tested</td></tr><tr><td>2027 64-bit</td><td>Tested</td></tr>
-</tbody></table></div>
-</section>
-
-<section class="docs-section" id="limitations"><h2>Limitations</h2>
-<p>Toritex is focused on publishing layouts from the drawing currently open in AutoCAD.</p>
-<ul><li>Toritex does not batch-process multiple DWG files in one operation.</li><li>Toritex does not export the Model tab, only layouts.</li><li>Toritex does not add logos or images to PDFs. Text watermarks and stamps are supported.</li><li>AutoCAD LT is not supported.</li><li>The publishing workflow uses AutoCAD's available plotting configuration.</li></ul>
-<div class="docs-note"><strong>Need help?</strong> Contact Toritex support with your AutoCAD version and a description of the problem: <a href="mailto:tools@toritex.com?subject=Toritex%20Support">tools@toritex.com</a></div>
-</section>
-
-</div></div></section>
-
-<section class="docs-cta"><div class="container">
-<h2>Ready to try Toritex?</h2><p>Start the 30-day fully functional trial and test the complete PDF publishing workflow in your own AutoCAD projects.</p>
-<a class="button primary large" href="download.html">Start Free Trial</a><a class="button outline large" href="pricing.html#buy">Pricing and Buy</a>
-</div></section>
+<main class="card">
+<div class="brand"><img src="/assets/toritex-logo.png" alt=""><span>Toritex</span></div>
+<h1>This page is not available right now</h1>
+<p>We are working on it and will be back later.</p>
+<p>Free tools for 3ds Max and AutoCAD: <a href="/tools/">All Tools</a></p>
+<p>Questions: <a href="mailto:tools@toritex.com">tools@toritex.com</a></p>
 </main>
-
-<footer class="footer">
-
-<div class="container footer-grid">
-
-<div>
-
-<a class="logo footer-brand" href="index.html">
-<div class="logo-square"><img src="assets/toritex-logo.png" alt=""></div>
-<span>Toritex</span>
-</a>
-
-<p>Batch PDF Publishing for AutoCAD. Built for architects, engineers and CAD professionals.</p>
-
-<p>Questions: <a href="mailto:tools@toritex.com?subject=Toritex%20Support">tools@toritex.com</a></p>
-
-</div>
-
-<div>
-
-<h4>Product</h4>
-
-<ul>
-<li><a href="index.html#features">Features</a></li>
-<li><a href="index.html#workflow">Workflow</a></li>
-<li><a href="pricing.html#buy">Pricing and Buy</a></li>
-<li><a href="download.html">Start Free Trial</a></li>
-</ul>
-
-</div>
-
-<div>
-
-<h4>Resources</h4>
-
-<ul>
-<li><a href="documentation.html">Documentation</a></li>
-<li><a href="/tools/">All Tools</a></li>
-<li><a href="#">Release Notes</a></li>
-<li><a href="/terms.html">Terms and Conditions</a></li>
-<li><a href="/refund.html">Refund Policy</a></li>
-<li><a href="/privacy.html">Privacy Policy</a></li>
-                <li><a href="#" data-cookie-settings>Cookie settings</a></li>
-</ul>
-
-</div>
-
-<div>
-
-<h4>Support</h4>
-
-<ul>
-<li><a href="mailto:tools@toritex.com?subject=Toritex%20Support">Contact</a></li>
-<li><a href="#">GitHub</a></li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="container footer-bottom">
-
-<p>© 2026 Toritex. All rights reserved.</p>
-
-</div>
-
-</footer>
-<script src="script.js"></script>
-<script src="/consent.js" data-ga-id="G-CCZPMS1H38" defer></script>
-
 </body>
 </html>
