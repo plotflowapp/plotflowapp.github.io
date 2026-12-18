@@ -102,17 +102,17 @@
 <p>Look at the saved path as well. An absolute path such as <code>C:\Projects\...</code> works on your computer and breaks when the file goes to a colleague or a client. Relative paths survive moving the project folder.</p>
 
 <h2>2. Images and PDF underlays</h2>
-<p>These are referenced the same way as xrefs. If the file moved, AutoCAD cannot find it, and the plot comes out with an empty frame or a missing background. The External References palette lists them too.</p>
+<p>These are referenced the same way as xrefs. If the file moved or was renamed, AutoCAD cannot find it. In the drawing you are left with an empty frame and the file path or file name, and the image itself is missing from the PDF. The External References palette lists them too.</p>
 
 <h2>3. Fonts</h2>
 <p>Open the text styles (<code>STYLE</code>) and check that each font exists on the machine that plots. If it does not, AutoCAD substitutes another one, and the text in the PDF can differ in width and shape from what you drew. That can push text out of its box.</p>
 
 <h2>4. Objects on layers that do not plot</h2>
 <p>A layer can be visible and still be set not to plot. Text and geometry on it show on screen and are missing from the PDF. In the Layer Properties Manager, check the plot setting of every layer that holds real content.</p>
-<p>Defpoints is a special case. It does not plot, and AutoCAD also stores dimension definition points there, so it is normal for it to contain objects. Viewport frames on a non-plotting layer are also intentional in many offices.</p>
+<p>Defpoints is a special case. It does not plot, and AutoCAD also stores dimension definition points there, so it is normal for it to contain objects. Viewport frames are another exception: some offices keep them on a non-plotting layer on purpose, others do not, so a frame on such a layer is not a mistake by itself.</p>
 
 <h2>5. Dimensions with typed-over text</h2>
-<p>If someone replaced the measured value of a dimension with their own number, the number stays put when the geometry changes. The drawing looks right and is wrong. Select the dimension and compare the displayed value with the measured one, or look for dimension text that is not a measurement.</p>
+<p>If someone replaced the measured value of a dimension with their own number, the number stays put when the geometry changes. The drawing looks right and is wrong. Select the dimension and open the Properties palette. If the Text override field is filled in, the text was typed by hand. Compare it with the Measurement field, which shows the real value.</p>
 
 <h2>6. Layouts with no viewport</h2>
 <p>A layout that has a sheet border but no viewport showing the drawing prints an empty sheet. It usually happens after copying a sheet, or when a viewport was deleted by accident.</p>
