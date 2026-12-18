@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoCAD pre-plot checklist: what to check in a DWG before you publish PDFs</title>
+    <meta name="description" content="Missing xrefs, layers that do not plot, forgotten TBD in the title block. A practical checklist for a DWG before you issue a PDF set.">
+    <meta name="theme-color" content="#35516D">
+    <link rel="canonical" href="https://toritex.com/tools/preplot-check/guides/autocad-pre-plot-checklist/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Pre-Plot Check">
+    <meta property="og:title" content="AutoCAD pre-plot checklist: what to check in a DWG before you publish PDFs">
+    <meta property="og:description" content="Eight things worth checking in a DWG before you issue a PDF set.">
+    <meta property="og:url" content="https://toritex.com/tools/preplot-check/guides/autocad-pre-plot-checklist/">
+    <link rel="icon" href="https://i.ibb.co/9kFcWmXZ/2026-10-22-13-45-49-Resources.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/site.css">
+    <style>
+        .ppc-brand { gap: 10px; font-weight: 700; }
+        .ppc-brand .logo-square { width: 38px; height: 38px; overflow: hidden; flex: 0 0 38px; }
+        .ppc-brand .logo-square img { width: 100%; height: 100%; object-fit: contain; }
+        .ppc-brand span { font-size: 22px; }
+        .guide { max-width: 780px; margin: 0 auto; padding: 48px 0 72px; }
+        .guide h1 { margin: 14px 0 10px; }
+        .guide h2 { margin: 40px 0 12px; }
+        .guide p, .guide li { line-height: 1.7; }
+        .guide ul { padding-left: 22px; }
+        .guide .meta { font-size: 14px; color: var(--text-light); }
+        .guide figure { margin: 22px 0; }
+        .guide figure img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 14px; }
+        .guide figure figcaption { margin-top: 8px; font-size: 14px; color: var(--text-light); }
+        .guide code { font-family: Consolas, "Courier New", monospace; font-size: .95em; }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "AutoCAD pre-plot checklist: what to check in a DWG before you publish PDFs",
+      "description": "Eight things worth checking in a DWG before you issue a PDF set, and how the free Pre-Plot Check tool runs the same checks in one pass.",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://toritex.com/tools/preplot-check/guides/autocad-pre-plot-checklist/",
+      "author": {"@type": "Organization", "name": "Toritex", "url": "https://toritex.com/tools/"},
+      "publisher": {"@type": "Organization", "name": "Toritex", "url": "https://toritex.com/tools/"}
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Toritex tools", "item": "https://toritex.com/tools/"},
+        {"@type": "ListItem", "position": 2, "name": "Pre-Plot Check", "item": "https://toritex.com/tools/preplot-check/"},
+        {"@type": "ListItem", "position": 3, "name": "AutoCAD pre-plot checklist", "item": "https://toritex.com/tools/preplot-check/guides/autocad-pre-plot-checklist/"}
+      ]
+    }
+    </script>
+</head>
+
+<body id="top">
+<header class="site-header">
+    <div class="container">
+        <a class="logo ppc-brand" href="/tools/preplot-check/" aria-label="Pre-Plot Check home">
+            <div class="logo-square">
+                <img src="https://i.ibb.co/9kFcWmXZ/2026-10-22-13-45-49-Resources.png" alt="Pre-Plot Check icon">
+            </div>
+            <span>Pre-Plot Check</span>
+        </a>
+
+        <nav class="navigation" aria-label="Pre-Plot Check navigation">
+            <a href="/tools/preplot-check/#checks">What It Checks</a>
+            <a href="/tools/preplot-check/#how-it-works">How It Works</a>
+            <a href="/tools/preplot-check/#faq">FAQ</a>
+            <a href="/tools/">All Tools</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="button primary" href="/tools/preplot-check/#download">Download Free</a>
+        </div>
+    </div>
+</header>
+
+<main>
+<div class="container">
+<article class="guide">
+
+<span class="section-tag">Guide</span>
+<h1>AutoCAD pre-plot checklist: what to check in a DWG before you publish PDFs</h1>
+<p class="meta">Updated December 18, 2026</p>
+
+<p>Most mistakes in a PDF set come from things that looked fine on screen. An xref that failed to load on someone else's computer. Text on a layer that does not plot. A title block that still says TBD. You find these after the set is issued, or worse, after the client opens it.</p>
+
+<p>This checklist covers eight things worth checking in each drawing before publishing. You can do all of them by hand. The last section shows how the free Pre-Plot Check tool for AutoCAD runs the same checks in one pass.</p>
+
+<h2>1. External references</h2>
+<p>Open the External References palette (<code>XREF</code>) and look for references marked as not found or unloaded.</p>
+<p>Look at the saved path as well. An absolute path such as <code>C:\Projects\...</code> works on your computer and breaks when the file goes to a colleague or a client. Relative paths survive moving the project folder.</p>
+
+<h2>2. Images and PDF underlays</h2>
+<p>These are referenced the same way as xrefs. If the file moved, AutoCAD cannot find it, and the plot comes out with an empty frame or a missing background. The External References palette lists them too.</p>
+
+<h2>3. Fonts</h2>
+<p>Open the text styles (<code>STYLE</code>) and check that each font exists on the machine that plots. If it does not, AutoCAD substitutes another one, and the text in the PDF can differ in width and shape from what you drew. That can push text out of its box.</p>
+
+<h2>4. Objects on layers that do not plot</h2>
+<p>A layer can be visible and still be set not to plot. Text and geometry on it show on screen and are missing from the PDF. In the Layer Properties Manager, check the plot setting of every layer that holds real content.</p>
+<p>Defpoints is a special case. It does not plot, and AutoCAD also stores dimension definition points there, so it is normal for it to contain objects. Viewport frames on a non-plotting layer are also intentional in many offices.</p>
+
+<h2>5. Dimensions with typed-over text</h2>
+<p>If someone replaced the measured value of a dimension with their own number, the number stays put when the geometry changes. The drawing looks right and is wrong. Select the dimension and compare the displayed value with the measured one, or look for dimension text that is not a measurement.</p>
+
+<h2>6. Layouts with no viewport</h2>
+<p>A layout that has a sheet border but no viewport showing the drawing prints an empty sheet. It usually happens after copying a sheet, or when a viewport was deleted by accident.</p>
+
+<h2>7. Leftovers in the title block</h2>
+<p>Search the attributes for placeholders such as TBD, TBC, TODO, XXX and ???. Also look for empty sheet numbers and empty sheet titles. These are easy to miss because the field looks fine in a quick scroll.</p>
+
+<h2>8. Duplicate sheet numbers</h2>
+<p>Two layouts with the same number are easy to create when you copy a sheet and forget to update the attribute. Check the numbers across the whole set, not only within one file.</p>
+
+<h2>Doing the same checks with Pre-Plot Check</h2>
+<p>Pre-Plot Check is a free AutoCAD tool from Toritex. It reads the drawing and reports the eight problems above. It does not change the DWG and does not send data anywhere.</p>
+<ul>
+    <li>Run it from the <strong>Toritex</strong> ribbon tab, panel <strong>Drawing Checks</strong>, button <strong>Pre-Plot Check</strong>. Typing <code>PREPLOTCHECK</code> on the command line works too.</li>
+    <li>Findings are grouped as errors, warnings and information. Inside a group, whole-drawing findings come first, then Model, then layouts in tab order.</li>
+    <li>A double click jumps to the layout or to the Model tab. Findings marked "Whole drawing" cover things shared by all layouts, such as xrefs, images and fonts, so there is nowhere to jump and you get the fix tip instead.</li>
+    <li>Each finding has a one-sentence tip for fixing it. The tips are also included in the CSV export, so you can pass the list on.</li>
+    <li>Fix things, then run the check again.</li>
+</ul>
+
+<figure>
+    <img src="/tools/preplot-check/preplot-check-preview.png" alt="Pre-Plot Check results window inside AutoCAD" loading="lazy">
+    <figcaption>The results window, with findings grouped by severity.</figcaption>
+</figure>
+
+<figure>
+    <img src="/tools/preplot-check/menue.png" alt="Pre-Plot Check button on the Toritex ribbon tab in AutoCAD" loading="lazy">
+    <figcaption>Where the button is: the Toritex tab, Drawing Checks panel.</figcaption>
+</figure>
+
+<h2>Limits you should know about</h2>
+<ul>
+    <li>A sheet number that is plain text and not a block attribute is not detected. Attributes are recognized by names such as SHEET_NUMBER, SHEETNO and DWG_NO.</li>
+    <li>Viewport frames and Defpoints are deliberately skipped in the non-plotting layer check.</li>
+    <li>It works with full AutoCAD 2024 to 2027 on 64-bit Windows. AutoCAD LT is not supported. Products built on AutoCAD, such as Architecture and Civil 3D, have not been tested.</li>
+    <li>This is an early version (0.3.0). If it misses something or reports something that is not a problem, write to <a href="mailto:tools@toritex.com?subject=Pre-Plot%20Check%20Support">tools@toritex.com</a>.</li>
+</ul>
+
+<p>You can download the tool from the <a href="/tools/preplot-check/#download">Pre-Plot Check page</a>.</p>
+
+</article>
+</div>
+</main>
+
+<footer class="footer">
+    <div class="container footer-grid">
+        <div>
+            <a class="logo footer-brand" href="/tools/preplot-check/" aria-label="Pre-Plot Check home">
+                <div class="logo-square"><img src="https://i.ibb.co/9kFcWmXZ/2026-10-22-13-45-49-Resources.png" alt=""></div>
+                <span>Pre-Plot Check</span>
+            </a>
+            <p>A free AutoCAD utility by Toritex.</p>
+            <p>Questions: <a href="mailto:tools@toritex.com?subject=Pre-Plot%20Check%20Support">tools@toritex.com</a></p>
+        </div>
+        <div>
+            <h4>Pre-Plot Check</h4>
+            <ul>
+                <li><a href="/tools/preplot-check/#checks">What it checks</a></li>
+                <li><a href="/tools/preplot-check/#how-it-works">How it works</a></li>
+                <li><a href="/tools/preplot-check/#download">Download</a></li>
+                <li><a href="/tools/preplot-check/#faq">FAQ</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Toritex</h4>
+            <ul>
+                <li><a href="/tools/">All tools for 3ds Max and AutoCAD</a></li>
+                <li><a href="https://ai2tex.toritex.com/">ai2tex for 3ds Max</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Support</h4>
+            <ul>
+                <li><a href="/privacy.html">Privacy Policy</a></li>
+                <li><a href="#" data-cookie-settings>Cookie settings</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <p>© 2026 Toritex · Pre-Plot Check</p>
+    </div>
+</footer>
+
+<script src="/consent.js" defer></script>
+
+</body>
+</html>
