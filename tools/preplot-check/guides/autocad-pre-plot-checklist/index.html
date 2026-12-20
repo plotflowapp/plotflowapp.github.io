@@ -10,7 +10,7 @@
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Pre-Plot Check">
     <meta property="og:title" content="AutoCAD pre-plot checklist: what to check in a DWG before you publish PDFs">
-    <meta property="og:description" content="Eight things worth checking in a DWG before you issue a PDF set.">
+    <meta property="og:description" content="Nine things worth checking in a DWG before you issue a PDF set.">
     <meta property="og:url" content="https://toritex.com/tools/preplot-check/guides/autocad-pre-plot-checklist/">
     <link rel="icon" href="https://i.ibb.co/9kFcWmXZ/2026-10-22-13-45-49-Resources.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,9 +41,9 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "AutoCAD pre-plot checklist: what to check in a DWG before you publish PDFs",
-      "description": "Eight things worth checking in a DWG before you issue a PDF set, and how the free Pre-Plot Check tool runs the same checks in one pass.",
+      "description": "Nine things worth checking in a DWG before you issue a PDF set, and how the free Pre-Plot Check tool runs the same checks in one pass.",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-20",
       "mainEntityOfPage": "https://toritex.com/tools/preplot-check/guides/autocad-pre-plot-checklist/",
       "author": {"@type": "Organization", "name": "Toritex", "url": "https://toritex.com/tools/"},
       "publisher": {"@type": "Organization", "name": "Toritex", "url": "https://toritex.com/tools/"}
@@ -91,11 +91,11 @@
 
 <span class="section-tag">Guide</span>
 <h1>AutoCAD pre-plot checklist: what to check in a DWG before you publish PDFs</h1>
-<p class="meta">Updated December 18, 2026</p>
+<p class="meta">Updated December 20, 2026</p>
 
 <p>Most mistakes in a PDF set come from things that looked fine on screen. An xref that failed to load on someone else's computer. Text on a layer that does not plot. A title block that still says TBD. You find these after the set is issued, or worse, after the client opens it.</p>
 
-<p>This checklist covers eight things worth checking in each drawing before publishing. You can do all of them by hand. The last section shows how the free Pre-Plot Check tool for AutoCAD runs the same checks in one pass.</p>
+<p>This checklist covers nine things worth checking in each drawing before publishing. You can do all of them by hand. The last section shows how the free Pre-Plot Check tool for AutoCAD runs the same checks in one pass.</p>
 
 <h2>1. External references</h2>
 <p>Open the External References palette (<code>XREF</code>) and look for references marked as not found or unloaded.</p>
@@ -123,11 +123,16 @@
 <h2>8. Duplicate sheet numbers</h2>
 <p>Two layouts with the same number are easy to create when you copy a sheet and forget to update the attribute. Check the numbers across the whole set, not only within one file.</p>
 
+<h2>9. Plot style tables (CTB and STB)</h2>
+<p>Every layout and every page setup points to a plot style table by file name. A CTB or STB file decides how colors and lineweights come out on paper. If the file is not available on the computer that plots, the sheet does not print the way you set it up.</p>
+<p>To check it by hand, open the Page Setup Manager, choose a page setup and look at the plot style table field. Do this for each layout, and for the Model tab as well.</p>
+
 <h2>Doing the same checks with Pre-Plot Check</h2>
-<p>Pre-Plot Check is a free AutoCAD tool from Toritex. It reads the drawing and reports the eight problems above. It does not change the DWG and does not send data anywhere.</p>
+<p>Pre-Plot Check is a free AutoCAD tool from Toritex. It reads the drawing and reports the nine problems above. It does not change the DWG and does not send data anywhere.</p>
 <ul>
     <li>Run it from the <strong>Toritex</strong> ribbon tab, panel <strong>Drawing Checks</strong>, button <strong>Pre-Plot Check</strong>. Typing <code>PREPLOTCHECK</code> on the command line works too.</li>
     <li>Findings are grouped as errors, warnings and information. Inside a group, whole-drawing findings come first, then Model, then layouts in tab order.</li>
+    <li>The plot style check looks at the CTB or STB file assigned to every layout and every page setup. A missing file on a layout is an error. On the Model tab and in a page setup it is a warning.</li>
     <li>A double click jumps to the layout or to the Model tab. Findings marked "Whole drawing" cover things shared by all layouts, such as xrefs, images and fonts, so there is nowhere to jump and you get the fix tip instead.</li>
     <li>Each finding has a one-sentence tip for fixing it. The tips are also included in the CSV export, so you can pass the list on.</li>
     <li>Fix things, then run the check again.</li>
